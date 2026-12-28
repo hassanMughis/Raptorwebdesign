@@ -6,8 +6,10 @@ export default function AgencyOverview() {
         style={{ "--dst--bg-layer": "var(--dst--secondary-color1)" }}
       />{" "}
       <div className="dst-wrapper__inner">
-        <div className="dst-cards cards-v5 container gt-s wp-block-ds-blocks-c-cards">
-          <div aria-hidden="true" className="cards-v5__wordmark" />
+        <div
+          style={{ paddingBottom: "clamp(48px,5vw,80px)" }}
+          className="dst-cards cards-v5 container gt-s wp-block-ds-blocks-c-cards"
+        >
           <div
             className="dst-cards__grid text-left media-cover media-cover-mobile r-none r-16x9-mobile is-horizontal align-center has-media-radius"
             style={{
@@ -43,142 +45,17 @@ export default function AgencyOverview() {
                   </h2>
                   <div className="c-heading__sub">
                     {
-                      " Our award-winning team handles the full process, including brand strategy, UX design and development integrated with digital marketing and ongoing optimization to grow your brand. Every client gets a dedicated team and consistent updates at each stage. "
+                      " Our team handles the full process, including brand strategy, UX design and development integrated with digital marketing and ongoing optimization to grow your brand. Every client gets a dedicated team and consistent updates at each stage. "
                     }
                   </div>
                 </div>
-                <div className="c-heading__description is-wysiwyg">
-                  <div
-                    className="custom-media-v4 container-custom container-center px-0 wp-block-ds-blocks-c-media"
-                    id="video"
-                    style={{ "--l-container-width": "110rem" }}
-                  >
-                    <div className="container dst-heading text-center text-center-mobile wp-block-ds-blocks-c-heading">
-                      <div
-                        className="c-heading"
-                        style={{ "--dst--subtitle-lh": "1.6" }}
-                      >
-                        <div className="c-heading__title -h2">
-                          {"View Our Work In Action"}
-                        </div>
-                        <div className="c-heading__sub">
-                          {" Watch the one‑minute video "}
-                        </div>
-                      </div>
-                    </div>
-                    <div className="dst-media">
-                      <a
-                        aria-controls="dst_dialog_video_1"
-                        aria-haspopup="dialog"
-                        aria-label="Play video: Digital-Silk-Showreel-small-with-audio"
-                        className="dst-media__primary is-video is-local media- media--tablet media--mobile r- r--tablet r--mobile is-popup"
-                        data-ds-dialog-id="dst_dialog_video_1"
-                        href="#dst_dialog_video_1"
-                        style={{
-                          "--c-media__position": "50% 50%",
-                          "--c-media__position-tablet": "50% 50%",
-                          "--c-media__position-mobile": "50% 50%",
-                        }}
-                      >
-                        <div className="c-video">
-                          <div className="c-video__wrap">
-                            <video
-                              aria-hidden="true"
-                              className="c-media__src"
-                              data-ds-media-hover-preview=""
-                              disablePictureInPicture
-                              height="720"
-                              loop
-                              muted
-                              playsInline
-                              preload="none"
-                              width="1280"
-                            ></video>
-                            <div className="c-video__controls">
-                              <span
-                                aria-hidden="true"
-                                className="c-video__btn btn-play"
-                              ></span>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                      <dialog
-                        aria-label="Video"
-                        aria-modal="true"
-                        className="ds-popup ds-popup--video ds-popup--video-actions"
-                        id="dst_dialog_video_1"
-                        role="dialog"
-                      >
-                        <button
-                          aria-label="Close"
-                          className="ds-popup__close modal-close"
-                          type="button"
-                        >
-                          <svg
-                            aria-hidden="true"
-                            className="icon icon-lib-icon-x"
-                            height="30"
-                            role="img"
-                            width="30"
-                          >
-                            <use xlinkHref="#lib-icon-x" />
-                          </svg>
-                        </button>
-                        <div className="ds-popup__content">
-                          <div className="c-video">
-                            <div className="c-video__wrap js-video-wrap is-video-playing">
-                              <video
-                                autoPlay
-                                className="c-media__src js-video-init"
-                                disablePictureInPicture
-                                loop
-                                muted
-                                playsInline
-                              ></video>
-                              <div className="c-video__controls">
-                                <button
-                                  className="c-video__btn btn-play is-playing"
-                                  title="Play video"
-                                  type="button"
-                                ></button>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          data-ds-media-share=""
-                          data-ds-media-share-error="Unable to copy. Select and copy this link:"
-                          data-ds-media-share-success="Video link copied."
-                        >
-                          <div className="case-studies-video__footer">
-                            <button
-                              className="case-studies-video__share"
-
-                              type="button"
-                            >
-                              <span>{"Share video link"}</span>
-                              <span
-                                aria-hidden="true"
-                                className="case-studies-video__link-icon"
-                              />
-                              <span className="case-studies-video__url">
-                                {
-                                  "www.digitalsilk.com/watch/our-work-in-design-development-branding-and-marketing/"
-                                }
-                              </span>
-                            </button>
-                          </div>
-                          <p
-                            className="case-studies-video__status"
-                            data-ds-media-share-status=""
-                            role="status"
-                          />
-                        </div>
-                      </dialog>{" "}
-                    </div>
-                  </div>
-                </div>
+                <a
+                  style={{ marginTop: "24px" }}
+                  className="c-btn -secondary -default"
+                  href="#packages"
+                >
+                  <span className="c-btn__txt">Compare packages</span>
+                </a>
               </div>
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">

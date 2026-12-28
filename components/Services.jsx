@@ -38,7 +38,7 @@ export default function Services() {
               "--dst--subtitle-lh": "1.6",
             }}
           >
-            <div className="c-heading__pre">{"WHY DIGITAL SILK?"}</div>
+            <div className="c-heading__pre">{"WHY RAPTORWEBDESIGN?"}</div>
             <h2 className="c-heading__title -h2">{"Explore Our Services"}</h2>
           </div>
           <div className="c-heading__description is-wysiwyg desc-text-left">

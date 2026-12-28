@@ -41,8 +41,7 @@ function PackageCard({ plan, service, onSelect }) {
         {features}
       </ul>
       <div className={styles.contact}>
-        <span>Speak with us</span>
-        <a href="tel:+18775144860">(877) 514-4860</a>
+        <a href="#contact">Ask about this package</a>
       </div>
       <button
         type="button"

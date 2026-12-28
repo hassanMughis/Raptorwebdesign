@@ -74,7 +74,7 @@ export default function Contact() {
                 }}
               >
                 <div className="c-heading__pre">
-                  {"TAKE THE DIGITAL SILK ROAD TO"}
+                  {"WORK WITH RAPTORWEBDESIGN"}
                 </div>
                 <div
                   className="c-heading__title -h2"
@@ -91,8 +91,7 @@ export default function Contact() {
                 <div className="dst-simple-text container-fluid px-0 wp-block-ds-blocks-simple-text">
                   <div className="dst-simple-text__inner is-wysiwyg">
                     <p className="wp-block-paragraph">
-                      {"Call us at "}
-                      <a href="tel:8002069413">{"(800) 206-9413"}</a>
+                      Tell us about your project and what you want to achieve.
                     </p>
                   </div>
                 </div>

@@ -35,19 +35,13 @@ export default function Header() {
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39948"
                     id="menu-item-39948"
                   >
-                    <a href="#reviews">{"Reviews"}</a>
+                    <a href="#services">{"Expertise"}</a>
                   </li>
                   <li
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39949"
                     id="menu-item-39949"
                   >
                     <a href="#contact">{"Contact"}</a>
-                  </li>
-                  <li
-                    className="menu-item menu-item-type-custom menu-item-object-custom menu-item-47901"
-                    id="menu-item-47901"
-                  >
-                    <a href="tel:8002069413">{"(800) 206-9413"}</a>
                   </li>
                 </ul>{" "}
               </nav>
@@ -66,180 +60,27 @@ export default function Header() {
               }}
             >
               <a
-                aria-label="Digital Silk Home Page"
+                aria-label="Raptorwebdesign home"
                 className="site-header__logo skip-lazy"
                 data-skip-lazy="1"
                 href="#main-content"
               >
                 <img
-                  alt="Digital Silk logo"
-                  className="icon icon-474 -img-format skip-lazy"
-                  data-skip-lazy="1"
-                  decoding="async"
-                  fetchPriority="auto"
-                  height="30"
-                  loading="eager"
-                  src="/assets/images/2026/03/logo.svg"
-                  width="30"
-                />{" "}
-                <div className="logo" style={{ width: "290px" }}>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 24.82 28.42"
-                      width="25px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M19.56,2.72c-1.32-.97-2.89-1.67-4.65-2.11-1.75-.44-4.12-.61-7.19-.61H0v28.42h8.25c2.98,0,5.35-.18,6.93-.61,1.58-.44,2.98-1.05,4.3-2.02,1.75-1.23,3.07-2.89,3.95-4.82.97-2.02,1.4-4.21,1.4-6.75s-.44-4.74-1.32-6.67c-.88-1.93-2.19-3.51-3.95-4.82ZM16.4,21.14c-1.4,1.49-3.77,2.19-6.93,2.19h-3.42V5.09h3.42c3.16,0,5.44.7,6.93,2.19,1.49,1.49,2.19,3.77,2.19,6.93s-.7,5.44-2.19,6.93Z"
-                        fill="#1b398f"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 6.05 28.42"
-                      width="6px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect fill="#1b398f" height="28.42" width="6.05" />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 27 28.42"
-                      width="27px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M12.79,13.46l4.01,4.68h4.1v.33c0,1.42-.59,2.59-1.76,3.51-1.17.92-2.67,1.34-4.6,1.34-2.59,0-4.68-.84-6.27-2.51-1.59-1.67-2.42-3.85-2.42-6.6s.84-5.02,2.42-6.69c1.59-1.67,3.76-2.51,6.44-2.51,1.42,0,2.67.33,3.76.84,1.09.5,2.17,1.42,3.09,2.67l3.93-2.93c-1.42-1.84-3.09-3.26-4.93-4.18-1.84-.92-3.93-1.42-6.1-1.42-4.18,0-7.61,1.34-10.37,4.01C1.34,6.69,0,10.11,0,14.21s1.34,7.52,4.1,10.2c2.67,2.67,6.19,4.01,10.37,4.01,3.68,0,6.69-1.25,9.03-3.76,2.34-2.51,3.51-5.77,3.51-9.86v-.84c-.08-.17-.08-.33-.08-.5h-14.13Z"
-                        fill="#1b398f"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 6.05 28.42"
-                      width="6px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect fill="#1b398f" height="28.42" width="6.05" />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 22.63 28.42"
-                      width="23px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <polygon
-                        fill="#1b398f"
-                        points="22.63 0 0 0 0 5.18 7.02 5.18 7.02 28.42 13.07 28.42 13.07 5.18 20.7 5.18 22.63 0"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 28.77 28.42"
-                      width="29px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M10.79,0L0,28.42h6.49S13.95,5.53,14.12,4.56c.18.97,3.95,12.98,3.95,12.98h-5.26l9.04,10.79h6.93L17.72,0h-6.93Z"
-                        fill="#1b398f"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 17.28 28.42"
-                      width="18px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <polygon
-                        fill="#1b398f"
-                        points="12.89 23.25 6.05 23.25 6.05 0 0 0 0 28.42 17.28 28.42 12.89 23.25"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 18.03 28.42"
-                      width="18px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M11.22,11.97c-.33-.17-.75-.33-1.25-.58-2.74-1.16-4.16-2.49-4.16-3.91,0-.91.33-1.66,1.08-2.24.66-.58,1.58-.83,2.74-.83.91,0,1.74.17,2.41.58.67.42,1.25,1,1.58,1.75l3.41-3.24c-.91-1.25-1.99-2.08-3.16-2.66-1.16-.58-2.58-.83-4.24-.83-2.83,0-5.07.75-6.81,2.16C1.08,3.57.17,5.4.17,7.65c0,1.66.42,2.99,1.33,4.16.91,1.16,2.58,2.41,4.9,3.57l1.99,1c2.58,1.25,3.91,2.49,3.91,3.82,0,1.08-.42,1.91-1.16,2.58-.75.66-1.83,1-3.24,1-1.08,0-2.16-.25-2.99-.83-.91-.58-1.58-1.33-1.91-2.33l-2.99.08,6.4,7.56c.66.08,1.33.17,2.08.17,2.91,0,5.24-.75,6.98-2.24,1.74-1.5,2.58-3.49,2.58-6.07-.08-1.75-.67-3.24-1.75-4.57-1.08-1.33-2.82-2.49-5.07-3.57Z"
-                        fill="#1b398f"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 6.05 28.42"
-                      width="6px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect fill="#1b398f" height="28.42" width="6.05" />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 17.28 28.42"
-                      width="17px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <polygon
-                        fill="#1b398f"
-                        points="12.89 23.25 6.05 23.25 6.05 0 0 0 0 28.42 17.28 28.42 12.89 23.25"
-                      />
-                    </svg>
-                  </div>
-                  <div className="hover">
-                    <div />
-                    <div />
-                    <svg
-                      height="29px"
-                      viewBox="0 0 22.98 28.42"
-                      width="23px"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <polygon
-                        fill="#1b398f"
-                        points="12.46 12.98 22.63 0 15.61 0 6.14 12.89 6.14 0 0 0 0 15.53 6.14 22.72 6.14 13.51 15.7 28.42 22.98 28.42 12.46 12.98"
-                      />
-                    </svg>
-                  </div>
-                </div>
+                  src="/assets/brand/raptor.svg"
+                  alt="Raptorwebdesign"
+                  width="564"
+                  height="180"
+                  fetchPriority="high"
+                  style={{
+                    display: "block",
+                    width: "auto",
+                    height: "clamp(30px, 3vw, 44px)",
+                    maxHeight: "none",
+                    filter: "none",
+                    opacity: 1,
+                    visibility: "visible",
+                  }}
+                />
               </a>
             </div>
           </div>
@@ -272,8 +113,6 @@ export default function Header() {
                     ["Services", "digital-services"],
                     ["Packages", "packages"],
                     ["Process", "process"],
-                    ["Industries", "industries"],
-                    ["Awards", "awards"],
                   ].map(([name, id]) => (
                     <li className="menu-item" key={id}>
                       <a href={"#" + id}>{name}</a>

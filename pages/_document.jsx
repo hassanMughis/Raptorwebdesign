@@ -8,11 +8,11 @@ export default function Document() {
           httpEquiv="Content-Security-Policy"
           content="form-action 'none'"
         />
-        <link rel="icon" href="/assets/images/2026/07/favicon.ico" />
+        <link rel="icon" href="/assets/brand/icon.svg" />
         <link rel="stylesheet" href="/assets/styles/home.css" />
         <script src="/assets/preview.js" />
       </Head>
-      <body className="home wp-singular page-template-default page page-id-510 wp-custom-logo wp-theme-digitalsilk no-banner">
+      <body className="home wp-singular page-template-default page page-id-510 wp-custom-logo no-banner">
         <Main />
         <NextScript />
       </body>

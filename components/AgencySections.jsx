@@ -115,9 +115,8 @@ export function AboutAgency() {
             How We Build <strong>Startup Brands</strong>
           </h2>
           <p>
-            Web Design Torque brings designers, developers and marketers
-            together to take your business from its first logo to its first
-            online sale.
+            Raptorwebdesign brings designers, developers and marketers together
+            to take your business from its first logo to its first online sale.
           </p>
           <dl>
             <dt>Design & development</dt>
@@ -192,21 +191,19 @@ export function GrowthBanner() {
   );
 }
 
-// Figures published on Web Design Torque's homepage.
 const metrics = [
-  ["168,400+", "Satisfied customers"],
-  ["171,700+", "Completed projects"],
-  ["370+", "Cups of coffee"],
-  ["1,640+", "Daily visits"],
+  ["26", "Packages"],
+  ["5", "Service categories"],
+  ["6", "Website plans"],
+  ["4", "E-store plans"],
 ];
-
 export function AgencyNumbers() {
   return (
     <section className={styles.numbers}>
       <div className={styles.wrap}>
-        <p className={styles.eyebrow}>Web Design Torque by the Numbers</p>
+        <p className={styles.eyebrow}>Raptorwebdesign by the Numbers</p>
         <h2 className={styles.title}>
-          <strong>200+ Years</strong> of Combined Experience
+          <strong>Compare</strong> Your Options
         </h2>
         <dl>
           {metrics.map(([number, label]) => (
@@ -230,22 +227,11 @@ export function Consultation() {
           <h2 className={styles.title}>
             Let’s Talk <strong>About Your Project</strong>
           </h2>
-          <div className={styles.links}>
-            <a href="tel:+18775144860">(877) 514-4860</a>
-            <a href="mailto:support@webdesigntorque.com">
-              support@webdesigntorque.com
-            </a>
-          </div>
         </div>
         <div className={styles.consultActions}>
           <a href="#quote" className={styles.action}>
             Get a Quote <span>&rarr;</span>
           </a>
-          <img
-            loading="lazy"
-            src={assets + "pay.png"}
-            alt="Payment methods at Web Design Torque include Visa, Mastercard, Discover, American Express and wire transfer"
-          />
         </div>
       </div>
     </section>

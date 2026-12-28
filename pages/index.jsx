@@ -15,12 +15,10 @@ import {
   Consultation,
 } from "../components/AgencySections";
 import Process from "../components/Process";
-import Testimonials from "../components/Testimonials";
+
 import Services from "../components/Services";
 
-import Differentiators from "../components/Differentiators";
 import Newsletter from "../components/Newsletter";
-import Awards from "../components/Awards";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import NewsletterPopup from "../components/NewsletterPopup";
@@ -43,10 +41,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>
-          Web Design &amp; Digital Marketing Agency Growing Brands | Digital
-          Silk
-        </title>
+        <title>Raptorwebdesign | Web Design &amp; Digital Marketing</title>
       </Head>
       <HomeInteractions />
       <IconSprite />
@@ -65,11 +60,9 @@ export default function Home() {
           <Process />
           <GrowthBanner />
           <AgencyNumbers />
-          <Testimonials />
+
           <Services />
-          <Differentiators />
           <Newsletter />
-          <Awards />
           <Contact />
           <Consultation />
         </main>
