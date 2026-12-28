@@ -27,10 +27,10 @@ export default function Newsletter() {
                 }}
               >
                 <div className="c-heading__title -h2">
-                  {"Get Our Latest Projects"}
+                  {"Stay Updated on Our Work"}
                 </div>
                 <div className="c-heading__sub">
-                  {" & Digital Trends to Grow Your Brand "}
+                  {" & Digital Insights to Move Your Business Forward "}
                 </div>
               </div>
             </div>

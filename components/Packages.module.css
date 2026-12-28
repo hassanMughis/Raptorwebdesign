@@ -2,6 +2,19 @@
   scroll-margin-top: 76px;
   background: #fff;
   color: #101d47;
+  padding-block: clamp(72px, 7vw, 118px);
+  padding-inline: 0;
+}
+.section :global(.dst-wrapper__inner) {
+  width: var(--site-container, min(calc(100% - clamp(20px, 5vw, 72px) * 2), 1380px));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.section :global(.dst-wrapper__inner > .container) {
+  width: 100%;
+  max-width: 100%;
+  padding-inline: 0;
 }
 .tabs,
 .channels {
@@ -20,6 +33,13 @@
 }
 .section :global(.c-heading__title) {
   color: #101d47;
+}
+.section :global(.c-heading__title strong) {
+  background: linear-gradient(100deg, #0b63ce 8%, #6540c9 58%, #a53ac7) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
 }
 .tabs button,
 .channels button {
@@ -63,8 +83,8 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(18px, 2vw, 36px);
-  max-width: 1440px;
-  width: 91%;
+  max-width: none;
+  width: 100%;
   margin: 0 auto;
 }
 .card {
@@ -171,9 +191,6 @@
   .tabs button {
     font-size: 14px;
     padding: 13px 10px;
-  }
-  .section {
-    padding-inline: 20px;
   }
   .tabs {
     margin-bottom: 28px;

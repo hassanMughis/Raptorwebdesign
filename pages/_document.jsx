@@ -10,6 +10,7 @@ export default function Document() {
         />
         <link rel="icon" href="/assets/brand/icon.svg" />
         <link rel="stylesheet" href="/assets/styles/home.css" />
+        <link rel="stylesheet" href="/assets/styles/layout.css" />
         <script src="/assets/preview.js" />
       </Head>
       <body className="home wp-singular page-template-default page page-id-510 wp-custom-logo no-banner">

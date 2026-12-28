@@ -1,28 +1,29 @@
 .copy {
-  --inset: 0px;
   container-type: inline-size;
   max-width: 73rem;
   color: white;
   margin-bottom: 3rem;
+  text-align: left;
 }
 .copy h1 {
   margin: 0;
   color: inherit;
   position: relative;
-  font-size: 8.35cqw;
-  line-height: 1;
-  letter-spacing: -0.035em;
+  font-size: clamp(32px, 5.4cqw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
   font-weight: 700;
   text-transform: uppercase;
 }
 .copy h1 span {
   display: block;
 }
-.copy h1 span:nth-child(2) {
-  margin-inline-start: calc(var(--inset) * 0.6);
-}
-.copy h1 span:nth-child(3) {
-  margin-inline-start: var(--inset);
+.highlight {
+  background: linear-gradient(100deg, #6ee7ff 4%, #7aa2ff 50%, #c452ff 96%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 .amp {
   color: #00e5ff;
@@ -30,28 +31,31 @@
 }
 .copy h1 em {
   display: block;
-  margin: 0.24em 0 0.1em var(--inset);
+  margin: 0.7em 0 0;
   color: #bad7f4;
-  font-size: 0.64em;
+  font-size: clamp(15px, 0.34em, 24px);
   font-style: italic;
   font-weight: 300;
-  line-height: 1.18;
-  letter-spacing: -0.015em;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
   text-transform: none;
-  white-space: nowrap;
+  white-space: normal;
 }
 .copy h1 em strong {
-  font-weight: 700;
-  background: linear-gradient(100deg, #a8d9ff, #8ba4ff 45%, #9154ff);
+  font-weight: 600;
+  background: linear-gradient(100deg, #a8d9ff, #8ba4ff 45%, #c47cff);
   background-clip: text;
+  -webkit-background-clip: text;
   color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 .copy p {
-  margin: 4.8cqw 0 0 var(--inset);
-  font-size: clamp(17px, 3.38cqw, 28px);
+  margin: 2rem 0 0;
+  max-width: 60ch;
+  font-size: clamp(16px, 2.2cqw, 22px);
   font-weight: 400;
-  line-height: 1.38;
-  color: inherit;
+  line-height: 1.5;
+  color: #dbe8ff;
 }
 .packages {
   display: inline-flex;
@@ -66,9 +70,6 @@
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
-}
-.copy > .packages {
-  margin-inline-start: var(--inset);
 }
 .packages:hover,
 .packages:focus-visible {
@@ -97,22 +98,10 @@
 }
 @media (min-width: 1113px) {
   .copy {
-    --inset: 17%;
     max-width: 100%;
   }
   .copy h1 {
-    font-size: 7.8cqw;
-  }
-  .amp {
-    position: absolute;
-    top: 0.26em;
-    left: 0.025em;
-    font-size: 2.55em;
-    font-style: italic;
-    color: transparent;
-    -webkit-text-stroke: 1.2px #00eaff;
-    transform: scaleX(0.70);
-    transform-origin: left;
+    font-size: clamp(44px, 6.2cqw, 68px);
   }
   .heroRow:has(> .quoteCard) {
     grid-template-columns: minmax(0, 1fr) clamp(350px, 29vw, 560px) !important;

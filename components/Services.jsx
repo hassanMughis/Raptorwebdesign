@@ -38,15 +38,17 @@ export default function Services() {
               "--dst--subtitle-lh": "1.6",
             }}
           >
-            <div className="c-heading__pre">{"WHY RAPTORWEBDESIGN?"}</div>
-            <h2 className="c-heading__title -h2">{"Explore Our Services"}</h2>
+            <div className="c-heading__pre">{"WHY RAPTOR?"}</div>
+            <h2 className="c-heading__title -h2">
+              {"Expertise Across Disciplines"}
+            </h2>
           </div>
           <div className="c-heading__description is-wysiwyg desc-text-left">
             <div className="dst-simple-text container-fluid px-0 wp-block-ds-blocks-simple-text">
               <div className="dst-simple-text__inner is-wysiwyg">
                 <p className="has-subtitle-font-size wp-block-paragraph">
                   {
-                    "Our experts handle everything related to web design and development, branding and digital marketing. We begin by taking the time to understand your business."
+                    "Our specialists bring together website design, development, brand identity, and digital marketing expertise. Every project begins with understanding your business, its priorities, and objectives."
                   }
                 </p>
               </div>
@@ -93,7 +95,7 @@ export default function Services() {
                     <span className="dst-tabs__item-text">
                       {" Custom "}
                       <br />
-                      {"Web Design "}
+                      {"Website Design "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -117,7 +119,7 @@ export default function Services() {
                     type="button"
                   >
                     <span className="dst-tabs__item-text">
-                      {" Web Development & Platform Integration "}
+                      {" Website Development & Platform Connectivity "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -141,7 +143,7 @@ export default function Services() {
                     type="button"
                   >
                     <span className="dst-tabs__item-text">
-                      {" eCommerce Design & Development "}
+                      {" eCommerce Development & Design "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -165,7 +167,7 @@ export default function Services() {
                     type="button"
                   >
                     <span className="dst-tabs__item-text">
-                      {" Branding & Brand Identity "}
+                      {" Branding & Visual Identity "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -189,7 +191,7 @@ export default function Services() {
                     type="button"
                   >
                     <span className="dst-tabs__item-text">
-                      {" SEO & Digital Marketing "}
+                      {" SEO & Online Marketing "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -213,7 +215,7 @@ export default function Services() {
                     type="button"
                   >
                     <span className="dst-tabs__item-text">
-                      {" Website Redesign & Optimization "}
+                      {" Website Redesign & Enhancement "}
                     </span>
                     <span className="dst-tabs__icon">
                       <img
@@ -259,7 +261,7 @@ export default function Services() {
                                   style={{ "--dst--subtitle-lh": "1.6" }}
                                 >
                                   <h3 className="c-heading__title -h3">
-                                    {"Custom Web Design"}
+                                    {"Custom Website Design"}
                                   </h3>
                                 </div>
                                 <div className="c-heading__description is-wysiwyg">
@@ -267,7 +269,7 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "We design custom websites around how your users behave. Every layout and feature comes from research and UX best practices, so your site looks good and moves people toward the actions that matter to your business."
+                                          "We create tailored websites based on real user behavior. Research and proven UX principles guide every design decision, ensuring your website combines visual appeal with intuitive functionality that encourages meaningful customer actions."
                                         }
                                       </p>
                                     </div>
@@ -279,10 +281,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -365,7 +367,9 @@ export default function Services() {
                                 >
                                   <h3 className="c-heading__title -h3">
                                     <strong>
-                                      {"Web Development & Platform Integration"}
+                                      {
+                                        "Website Development & Platform Connectivity"
+                                      }
                                     </strong>
                                   </h3>
                                 </div>
@@ -374,7 +378,7 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "We build on WordPress and other platforms, depending on what your business needs. Our developers write clean code and make sure your website works well on every device."
+                                          "We develop websites using WordPress and other platforms suited to your business requirements. Our developers prioritize clean coding practices and ensure consistent website functionality across different devices."
                                         }
                                       </p>
                                     </div>
@@ -386,10 +390,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -473,7 +477,7 @@ export default function Services() {
                                   style={{ "--dst--subtitle-lh": "1.6" }}
                                 >
                                   <h3 className="c-heading__title -h3">
-                                    {"eCommerce Design & Development"}
+                                    {"eCommerce Development & Design"}
                                   </h3>
                                 </div>
                                 <div className="c-heading__description is-wysiwyg">
@@ -481,12 +485,7 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "Our team creates online stores on Shopify, WooCommerce and custom platforms."
-                                        }
-                                      </p>
-                                      <p className="wp-block-paragraph">
-                                        {
-                                          "Every eCommerce project we work on is designed to turn your leads into buyers by making product pages, filters and the checkout process simple and smooth."
+                                          "We build digital storefronts using Shopify, WooCommerce, and tailored platforms. Our eCommerce solutions focus on converting potential customers into paying buyers through intuitive product layouts, convenient filtering options, and a seamless checkout experience."
                                         }
                                       </p>
                                     </div>
@@ -498,10 +497,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -579,7 +578,7 @@ export default function Services() {
                                 >
                                   <h3 className="c-heading__title -h3">
                                     <strong>
-                                      {"Branding & Brand Identity"}
+                                      {"Branding & Visual Identity"}
                                     </strong>
                                   </h3>
                                 </div>
@@ -588,12 +587,12 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "Our team builds brand identities from scratch, including logo design, visual systems, messaging and guidelines."
+                                          "We develop original brand identities through distinctive logos, cohesive visual systems, strategic messaging, and comprehensive guidelines."
                                         }
                                       </p>
                                       <p className="wp-block-paragraph">
                                         {
-                                          "If you are going through a rebrand, we make sure your new identity is consistent everywhere."
+                                          "When refreshing your brand, we ensure your updated identity remains consistent across every customer touchpoint."
                                         }
                                       </p>
                                     </div>
@@ -605,10 +604,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -690,7 +689,7 @@ export default function Services() {
                                   style={{ "--dst--subtitle-lh": "1.6" }}
                                 >
                                   <h3 className="c-heading__title -h3">
-                                    {"SEO & Digital Marketing"}
+                                    {"SEO & Online Marketing"}
                                   </h3>
                                 </div>
                                 <div className="c-heading__description is-wysiwyg">
@@ -698,7 +697,7 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "SEO best practices go into every project from the start. Our digital marketing team handles SEO, paid campaigns, social media marketing and content so your site gets found by your target audience."
+                                          "Search engine optimization forms the foundation of every project we undertake. Our marketing specialists combine SEO, paid advertising, social media strategies, and content creation to increase website visibility among your ideal customers."
                                         }
                                       </p>
                                     </div>
@@ -710,10 +709,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -792,7 +791,7 @@ export default function Services() {
                                   style={{ "--dst--subtitle-lh": "1.6" }}
                                 >
                                   <h3 className="c-heading__title -h3">
-                                    {"Website Redesign & Optimization"}
+                                    {"Website Redesign & Enhancement"}
                                   </h3>
                                 </div>
                                 <div className="c-heading__description is-wysiwyg">
@@ -800,12 +799,12 @@ export default function Services() {
                                     <div className="dst-simple-text__inner is-wysiwyg">
                                       <p className="wp-block-paragraph">
                                         {
-                                          "If your website is underperforming, a redesign can make a big difference."
+                                          "When your website falls short, a strategic redesign can improve performance."
                                         }
                                       </p>
                                       <p className="wp-block-paragraph">
                                         {
-                                          "As your web design agency, we audit your platform, protect your SEO rankings and rebuild your site so it is faster, provides a better user experience and looks more modern."
+                                          "As your web design partner, we evaluate your existing website, preserve search visibility, and refine its structure to deliver faster loading speeds, smoother user experiences, and a contemporary visual identity."
                                         }
                                       </p>
                                     </div>
@@ -817,10 +816,10 @@ export default function Services() {
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
                                       href="#packages"
-                                      title="Compare packages"
+                                      title="View packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Compare packages"}
+                                        {"View Packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -901,37 +900,37 @@ export default function Services() {
                 <div className="dst-tabs__pagination">
                   <button
                     aria-current="true"
-                    aria-label="Custom  Web Design"
+                    aria-label="Custom Website Design"
                     className="dst-tabs__dot"
                     data-tab-index="1"
                     type="button"
                   />
                   <button
-                    aria-label={"Web Development & Platform Integration"}
+                    aria-label={"Website Development & Platform Connectivity"}
                     className="dst-tabs__dot"
                     data-tab-index="2"
                     type="button"
                   />
                   <button
-                    aria-label={"eCommerce Design & Development"}
+                    aria-label={"eCommerce Development & Design"}
                     className="dst-tabs__dot"
                     data-tab-index="3"
                     type="button"
                   />
                   <button
-                    aria-label={"Branding & Brand Identity"}
+                    aria-label={"Branding & Visual Identity"}
                     className="dst-tabs__dot"
                     data-tab-index="4"
                     type="button"
                   />
                   <button
-                    aria-label={"SEO & Digital Marketing"}
+                    aria-label={"SEO & Online Marketing"}
                     className="dst-tabs__dot"
                     data-tab-index="5"
                     type="button"
                   />
                   <button
-                    aria-label={"Website Redesign & Optimization"}
+                    aria-label={"Website Redesign & Enhancement"}
                     className="dst-tabs__dot"
                     data-tab-index="6"
                     type="button"

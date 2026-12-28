@@ -1,0 +1,57 @@
+/* Shared horizontal container rhythm so every section aligns with equal side spacing. */
+:root {
+  --site-gutter: clamp(20px, 5vw, 72px);
+  --site-max-width: 1380px;
+  --site-container: min(calc(100% - var(--site-gutter) * 2), var(--site-max-width));
+  --site-inset: max(var(--site-gutter), calc((100% - var(--site-max-width)) / 2));
+}
+
+/* Header & Hero: match exact left and right edges with the rest of the page */
+:is(.site-header__top, .site-header__main) > .site-header__row {
+  width: 100%;
+  max-inline-size: none;
+  padding-inline: var(--site-inset);
+}
+
+.home-hero-v2 .dst-banner__inner {
+  width: 100%;
+  max-inline-size: none;
+  padding-inline: var(--site-inset);
+}
+
+/* Direct outer .container elements inside theme sections (AgencyOverview, Process, Services, Footer) */
+.dst-wrapper__inner > .container,
+.dst-wrapper__inner > .site-footer__bottom > .ds-columns__inner.container,
+.dst-content2__container.container,
+.dst-contact-footer > .ds-columns__inner.container {
+  width: var(--site-container);
+  max-width: none;
+  max-inline-size: none;
+  padding-inline: 0;
+  margin-inline: auto;
+}
+
+/* Keep nested .container blocks inside columns/cards flush to their parent column */
+.ds-column .container,
+.dst-wrapper__inner > .container .container {
+  width: 100%;
+  max-width: 100%;
+  padding-inline: 0;
+}
+
+/* Newsletter card aligns edge-to-edge with every other section while keeping inner text padded */
+.newsletter-signup {
+  padding-inline: 0;
+}
+
+.newsletter-signup > .ds-columns__inner.container {
+  width: var(--site-container);
+  max-width: none;
+  max-inline-size: none;
+  padding-inline: 0;
+  margin-inline: auto;
+}
+
+.newsletter-signup .ds-row {
+  padding-inline: clamp(20px, 3vw, 48px);
+}

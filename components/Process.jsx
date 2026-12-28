@@ -71,25 +71,27 @@ export default function Process() {
                       "--dst--subtitle-lh": "1.6",
                     }}
                   >
-                    <div className="c-heading__pre">{"HOW WE WORK"}</div>
+                    <div className="c-heading__pre">{"OUR WORKING APPROACH"}</div>
                     <h2 className="c-heading__title -h2">
-                      {"Custom Web Design Process"}
+                      {"Our Custom Website Design Process"}
                     </h2>
                   </div>
                   <div className="c-heading__description is-wysiwyg">
                     <ol className={agency.phases}>
                       <li>
-                        <strong>Consultation</strong>Tell us who you want to
-                        reach and what a successful launch looks like.
+                        <strong>Discovery</strong>We identify your target
+                        audience and establish clear objectives for a successful
+                        website launch.
                       </li>
                       <li>
-                        <strong>Research &amp; development</strong>We study your
-                        market, map the customer journey and build your site.
+                        <strong>Strategy &amp; Development</strong>We analyze
+                        your industry, outline user journeys, and develop your
+                        website.
                       </li>
                       <li>
-                        <strong>Marketing</strong>After launch, we use search,
-                        social media and paid campaigns to bring visitors to
-                        your site.
+                        <strong>Promotion</strong>Once live, we attract website
+                        visitors through SEO, social media, and targeted paid
+                        advertising.
                       </li>
                     </ol>
                   </div>
@@ -148,12 +150,12 @@ export default function Process() {
                           <div className="c-block__tagline">
                             <span>{"STEP 01"}</span>
                           </div>
-                          <h3 className="c-block__title">{"Web Strategy"}</h3>
+                          <h3 className="c-block__title">{"Website Strategy"}</h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " Before anything gets built, we sit down and learn your business. Goals, audience, competition, what your current site does well and where it falls short. From there, we put together a plan that gives your brand room to grow. "
+                                  "Every successful website begins with understanding your business. We examine your objectives, target market, competitors, existing website strengths, and areas that need improvement. These findings shape a strategic roadmap designed to support your brand's long-term direction and future growth."
                                 }
                               </div>
                             </div>
@@ -181,13 +183,13 @@ export default function Process() {
                             <span>{"STEP 02"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Planning & Information Architecture"}
+                            {"Structure & Content Planning"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We organize your content, map the sitemap and define clear user journeys so visitors can find what they need and take the next step. "
+                                  "We arrange your website content, establish its structure, and create intuitive navigation paths that help users locate information and move forward with confidence."
                                 }
                               </div>
                             </div>
@@ -215,13 +217,13 @@ export default function Process() {
                             <span>{"STEP 03"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Messaging & Conversion Funnel"}
+                            {"Communication & Conversion Strategy"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We shape the messaging and calls to action around your audience, connecting each stage of the journey to a clear conversion goal. "
+                                  "We develop audience-focused messaging and purposeful calls to action, guiding visitors through each interaction toward a specific and measurable business objective."
                                 }
                               </div>
                             </div>
@@ -249,13 +251,13 @@ export default function Process() {
                             <span>{"STEP 04"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Wireframes & UX Design"}
+                            {"Wireframing & Experience Design"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We map page layouts and key interactions before visual design, making the experience easy to understand and navigate on every device. "
+                                  "We establish page structures and essential interactions before designing visuals, ensuring visitors can navigate your website effortlessly across different screen sizes."
                                 }
                               </div>
                             </div>
@@ -283,13 +285,13 @@ export default function Process() {
                             <span>{"STEP 05"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Custom Web Development & Integration"}
+                            {"Tailored Web Development & Connectivity"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We build the website around your requirements and connect the platforms and tools your business relies on. "
+                                  "We develop your website according to business specifications while integrating the systems and applications essential to your operations."
                                 }
                               </div>
                             </div>
@@ -317,13 +319,13 @@ export default function Process() {
                             <span>{"STEP 06"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Testing & Quality Assurance"}
+                            {"Validation & Quality Testing"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We check functionality, responsiveness, accessibility and performance across devices and browsers before launch. "
+                                  "We evaluate functionality, mobile compatibility, accessibility, and speed across different devices and browsers."
                                 }
                               </div>
                             </div>
@@ -351,13 +353,13 @@ export default function Process() {
                             <span>{"STEP 07"}</span>
                           </div>
                           <h3 className="c-block__title">
-                            {"Launch & Ongoing Optimization"}
+                            {"Deployment & Continuous Improvement"}
                           </h3>
                           <div className="c-block__content">
                             <div>
                               <div className="c-block__description">
                                 {
-                                  " We prepare the website for launch, monitor performance and use insights to guide ongoing improvements. "
+                                  "We ready your website for publication, track its performance, and apply findings to inform continuous enhancements."
                                 }
                               </div>
                             </div>

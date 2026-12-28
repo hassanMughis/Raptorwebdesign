@@ -95,20 +95,24 @@ export default function Hero({ selectedPlan }) {
                     <div className="ds-column">
                       <div className={styles.copy}>
                         <h1>
-                          <span>Full Service Agency</span>{" "}
-                          <span>Website Design</span>{" "}
                           <span>
-                            <b className={styles.amp}>&amp;</b> Digital
-                            Marketing
+                            Web Design <b className={styles.amp}>&amp;</b>
+                          </span>{" "}
+                          <span>Digital Marketing</span>{" "}
+                          <span className={styles.highlight}>
+                            Built Around Your Business
                           </span>
                           <em>
-                            For <strong>Startups</strong>
+                            For <strong>Startups</strong> | For{" "}
+                            <strong>Small Businesses</strong> | For{" "}
+                            <strong>Established Brands</strong>
                           </em>
                         </h1>
                         <p>
-                          Raptorwebdesign helps startups build their brands,
-                          launch custom websites and reach more customers
-                          online.
+                          From your first brand identity to your next digital
+                          expansion, Raptor Web Design brings design,
+                          technology, and marketing together to move your
+                          business forward.
                         </p>
                         <a className={styles.packages} href="#packages">
                           Top Packages

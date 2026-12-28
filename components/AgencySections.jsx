@@ -28,32 +28,32 @@ export function Partners() {
 const services = [
   [
     "Logo & Graphic Design",
-    "Logo concepts, illustrations and graphics for print and digital use.",
+    "Create a recognizable brand with distinctive logos, compelling graphics, and visuals that communicate your business personality.",
     "M4 20l3-9 10-9 5 5-10 10z M7 11l5 6 M15 4l5 5",
   ],
   [
     "Web & CMS Development",
-    "Responsive websites and online stores your team can update.",
+    "Custom-built websites and flexible content management systems designed for usability, performance, and future expansion.",
     "M2 4h20v16H2z M2 8h20 M9 12l-2 2 2 2 M15 12l2 2-2 2",
   ],
   [
-    "Mobile Apps",
-    "Product flows, screen designs and development for iOS and Android.",
+    "Mobile App Development",
+    "Intuitive iOS and Android applications that connect your business with customers through seamless mobile experiences.",
     "M6 2h12v20H6z M10 5h4 M11 19h2",
   ],
   [
     "Video Animation",
-    "Scripts, storyboards, voiceovers and animation for product launches.",
+    "Bring complex ideas to life through engaging animated videos, creative storytelling, and purposeful motion graphics.",
     "M2 5h14v14H2z M16 10l6-4v12l-6-4z M7 9l4 3-4 3z",
   ],
   [
     "Digital Marketing",
-    "Search optimization, social campaigns and reputation management.",
+    "Reach the right audience through targeted SEO, social media campaigns, and performance-focused marketing strategies.",
     "M3 20h18 M5 17v-4 M11 17V9 M17 17V6 M3 9l7-6 4 2 6-4",
   ],
   [
     "Brand Identity",
-    "Visual guidelines, stationery and marketing materials for your brand.",
+    "Establish a consistent visual identity with carefully crafted brand guidelines, typography, color palettes, and marketing collateral.",
     "M3 3h8v8H3z M14 3h7v8h-7z M3 14h8v7H3z M17.5 14l4 3.5-4 4-4-4z",
   ],
 ];
@@ -62,9 +62,9 @@ export function ServiceDirectory({ onSelect }) {
   return (
     <section id="digital-services" className={styles.directory}>
       <div className={styles.wrap}>
-        <p className={styles.eyebrow}>Our Services</p>
+        <p className={styles.eyebrow}>Our Expertise</p>
         <h2 className={styles.title}>
-          Digital Services <strong>for Startups</strong>
+          Digital Solutions <strong>for Every Stage of Business</strong>
         </h2>
         <div className={styles.services}>
           {services.map(([name, description, icon]) => (
@@ -169,13 +169,13 @@ export function GrowthBanner() {
     <section className={styles.growth}>
       <div className={styles.wrap}>
         <div>
-          <p className={styles.eyebrow}>Growing Your Business</p>
+          <p className={styles.eyebrow}>Your Next Milestone</p>
           <h2 className={styles.title}>
-            Ready to <strong>Expand Online?</strong>
+            Ready to <strong>Grow Digitally?</strong>
           </h2>
           <p>
-            Compare website, store and marketing packages by budget, features
-            and the support you need after launch.
+            Review website, eCommerce and marketing solutions based on your
+            budget, requirements and ongoing post-launch support needs.
           </p>
           <a className={styles.action} href="#packages">
             View Pricing <span>→</span>

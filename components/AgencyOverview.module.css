@@ -1,0 +1,14 @@
+.cards.cards {
+  width: var(
+    --site-container,
+    min(calc(100% - clamp(20px, 5vw, 72px) * 2), 1380px)
+  );
+  max-width: none;
+  margin-inline: auto;
+}
+
+.cards :global(.dst-cards__grid) {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}

@@ -1,3 +1,5 @@
+import styles from "./AgencyOverview.module.css";
+
 export default function AgencyOverview() {
   return (
     <div className="dst-wrapper is-style-colors-inverted container-fluid px-0 gt wp-block-ds-blocks-dst-wrapper">
@@ -8,7 +10,7 @@ export default function AgencyOverview() {
       <div className="dst-wrapper__inner">
         <div
           style={{ paddingBottom: "clamp(48px,5vw,80px)" }}
-          className="dst-cards cards-v5 container gt-s wp-block-ds-blocks-c-cards"
+          className={`dst-cards cards-v5 container gt-s wp-block-ds-blocks-c-cards ${styles.cards}`}
         >
           <div
             className="dst-cards__grid text-left media-cover media-cover-mobile r-none r-16x9-mobile is-horizontal align-center has-media-radius"

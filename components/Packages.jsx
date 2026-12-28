@@ -30,7 +30,7 @@ function PackageCard({ plan, service, onSelect }) {
 
   return (
     <article className={styles.card}>
-      <h3>{plan.name} Package</h3>
+      <h3>{plan.name}</h3>
       <p className={styles.summary}>{plan.description}</p>
       {price}
       <ul
@@ -41,23 +41,23 @@ function PackageCard({ plan, service, onSelect }) {
         {features}
       </ul>
       <div className={styles.contact}>
-        <a href="#contact">Ask about this package</a>
+        <a href="#contact">Inquire about this package</a>
       </div>
       <button
         type="button"
         className={styles.details}
         aria-haspopup="dialog"
-        aria-label={"View detail for " + label}
+        aria-label={"View features for " + label}
         onClick={() => dialog.current.showModal()}
       >
-        View Detail
+        View Features
       </button>
       <button
         type="button"
-        aria-label={"Start project with " + label}
+        aria-label={"Begin project with " + label}
         onClick={startProject}
       >
-        Start Project <span aria-hidden="true">&rarr;</span>
+        Begin Project <span aria-hidden="true">&rarr;</span>
       </button>
       <dialog ref={dialog} className={styles.modal} aria-labelledby={titleId}>
         <div className={styles.modalHeader}>
@@ -76,7 +76,7 @@ function PackageCard({ plan, service, onSelect }) {
           {features}
         </ul>
         <button type="button" onClick={startProject}>
-          Start Project <span aria-hidden="true">&rarr;</span>
+          Begin Project <span aria-hidden="true">&rarr;</span>
         </button>
       </dialog>
     </article>
@@ -84,7 +84,7 @@ function PackageCard({ plan, service, onSelect }) {
 }
 
 export default function Packages({ onSelect }) {
-  const [category, setCategory] = useState("Website");
+  const [category, setCategory] = useState("Websites");
   const [channel, setChannel] = useState("ORM");
   const marketing = category === "Digital Marketing";
   const plans = marketing ? packages[category][channel] : packages[category];
@@ -106,13 +106,13 @@ export default function Packages({ onSelect }) {
               "--dst--title-mb": "2rem",
             }}
           >
-            <div className="c-heading__pre">Service Packages</div>
+            <div className="c-heading__pre">Flexible Pricing</div>
             <h2 id="packages-title" className="c-heading__title -h2">
-              Choose a Plan <strong>That Fits Your Budget</strong>
+              Find the Right Package <strong>for Your Business Needs</strong>
             </h2>
             <div className="c-heading__sub">
-              Select a service to compare prices and see what each package
-              includes.
+              Choose your service, review the pricing, and see everything
+              included before deciding.
             </div>
           </div>
         </div>
