@@ -81,12 +81,12 @@ export default function Footer() {
             <a
               href="#main-content"
               aria-label="Raptorwebdesign home"
-              style={{ width: "70%" }}
+              style={{ width: "clamp(220px, 32%, 380px)" }}
             >
               <img
-                src="/assets/brand/raptor.svg"
-                width="564"
-                height="180"
+                src="/assets/brand/raptor-footer.svg"
+                width="1159"
+                height="138"
                 style={{ display: "block", width: "100%", height: "auto", opacity: 0.25 }}
                 alt="Raptorwebdesign"
               />

@@ -26,12 +26,6 @@ export default function Header() {
               >
                 <ul className="nav-main__links" id="menu-secondary-header-menu">
                   <li
-                    className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39945"
-                    id="menu-item-39945"
-                  >
-                    <a href="#about">{"About"}</a>
-                  </li>
-                  <li
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39948"
                     id="menu-item-39948"
                   >

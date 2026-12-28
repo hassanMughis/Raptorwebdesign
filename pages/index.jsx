@@ -6,10 +6,10 @@ import Hero from "../components/Hero";
 import AgencyOverview from "../components/AgencyOverview";
 import { useState } from "react";
 import Packages from "../components/Packages";
+import Portfolio from "../components/Portfolio";
 import {
   Partners,
   ServiceDirectory,
-  AboutAgency,
   GrowthBanner,
   AgencyNumbers,
   Consultation,
@@ -55,8 +55,8 @@ export default function Home() {
           <Partners />
           <AgencyOverview />
           <ServiceDirectory onSelect={requestQuote} />
-          <AboutAgency />
           <Packages onSelect={requestQuote} />
+          <Portfolio />
           <Process />
           <GrowthBanner />
           <AgencyNumbers />
