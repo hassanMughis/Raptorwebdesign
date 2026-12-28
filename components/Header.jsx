@@ -106,6 +106,7 @@ export default function Header() {
                   {[
                     ["Services", "digital-services"],
                     ["Packages", "packages"],
+                    ["Portfolio", "portfolio"],
                     ["Process", "process"],
                   ].map(([name, id]) => (
                     <li className="menu-item" key={id}>

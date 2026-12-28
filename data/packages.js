@@ -408,7 +408,7 @@ export const packages = {
         name: "Advanced Package",
         price: 1200,
         features: [
-          "Business analysis",
+          "Business assessment",
           "Audience analysis",
           "Competitor analysis",
           "60+ targeted keywords",

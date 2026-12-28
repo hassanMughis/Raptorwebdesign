@@ -11,7 +11,7 @@ export default function Footer() {
           className="c-bg"
           style={{
             "--dst--bg-layer":
-              "linear-gradient(90deg, #075580, #123b86 48%, #382084)",
+              "radial-gradient(ellipse at 80% 50%, #201746, transparent 65%), linear-gradient(180deg, #09142f, #030717)",
           }}
         />
         <div className="dst-wrapper__inner">

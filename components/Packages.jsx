@@ -93,7 +93,7 @@ export default function Packages({ onSelect }) {
     <section
       id="packages"
       aria-labelledby="packages-title"
-      className={`dst-wrapper container-fluid gt gb portfolio-module ${styles.section}`}
+      className={`dst-wrapper container-fluid gt gb ${styles.section}`}
     >
       <div className="dst-wrapper__inner">
         <div className="container px-0 gt-s gb-s dst-heading text-center text-center-mobile">
@@ -101,14 +101,14 @@ export default function Packages({ onSelect }) {
             className="c-heading"
             style={{
               "--dst--pretitle-ls": "0.19em",
-              "--dst--pretitle-color": "var(--dst--secondary-color3)",
+              "--dst--pretitle-color": "#355cbe",
               "--dst--title-ls": "-0.03em",
               "--dst--title-mb": "2rem",
             }}
           >
             <div className="c-heading__pre">Flexible Pricing</div>
             <h2 id="packages-title" className="c-heading__title -h2">
-              Find the Right Package <strong>for Your Business Needs</strong>
+              Choose a Plan <strong>That Fits Your Budget</strong>
             </h2>
             <div className="c-heading__sub">
               Choose your service, review the pricing, and see everything

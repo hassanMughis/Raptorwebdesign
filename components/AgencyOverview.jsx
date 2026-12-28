@@ -43,11 +43,12 @@ export default function AgencyOverview() {
                   style={{ "--dst--subtitle-lh": "1.6" }}
                 >
                   <h2 className="c-heading__title -h2">
-                    {"Web Design Agency Delivering Custom Solutions"}
+                    {"A Web Design Agency "}
+                    <strong>{"Built for Business Growth"}</strong>
                   </h2>
                   <div className="c-heading__sub">
                     {
-                      " Our team handles the full process, including brand strategy, UX design and development integrated with digital marketing and ongoing optimization to grow your brand. Every client gets a dedicated team and consistent updates at each stage. "
+                      "At Raptor Web Design, every project starts with understanding your business, your audience, and your ambitions. We combine creative direction, user-focused design, development, and digital marketing to deliver solutions that serve a clear business purpose, with transparent communication from concept to launch."
                     }
                   </div>
                 </div>
@@ -56,14 +57,14 @@ export default function AgencyOverview() {
                   className="c-btn -secondary -default"
                   href="#packages"
                 >
-                  <span className="c-btn__txt">Compare packages</span>
+                  <span className="c-btn__txt">Compare Our Packages</span>
                 </a>
               </div>
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
                 <a
-                  aria-label="Branding strategy"
+                  aria-label="Brand identity"
                   className="c-block__link"
                   href="#services"
                 >
@@ -82,8 +83,8 @@ export default function AgencyOverview() {
                   </div>
                   <div className="c-block__body">
                     <h3 className="c-block__title">
-                      <strong>{"Branding Strategies"}</strong>
-                      {" To Drive Engagement"}
+                      <strong>{"Brand Identity"}</strong>
+                      {" That Sets You Apart"}
                     </h3>
                   </div>
                 </a>
@@ -92,7 +93,7 @@ export default function AgencyOverview() {
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
                 <a
-                  aria-label="Custom Web Design"
+                  aria-label="Custom web design"
                   className="c-block__link"
                   href="#services"
                 >
@@ -112,7 +113,7 @@ export default function AgencyOverview() {
                   <div className="c-block__body">
                     <h3 className="c-block__title">
                       <strong>{"Custom Web Design"}</strong>
-                      {" To Drive Conversions"}
+                      {" That Converts Visitors"}
                     </h3>
                   </div>
                 </a>
@@ -121,7 +122,7 @@ export default function AgencyOverview() {
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
                 <a
-                  aria-label="Ecommerce"
+                  aria-label="eCommerce development"
                   className="c-block__link"
                   href="#services"
                 >
@@ -141,7 +142,7 @@ export default function AgencyOverview() {
                   <div className="c-block__body">
                     <h3 className="c-block__title">
                       <strong>{"eCommerce Development"}</strong>
-                      {" To Drive Sales"}
+                      {" That Simplifies Selling"}
                     </h3>
                   </div>
                 </a>
@@ -170,7 +171,7 @@ export default function AgencyOverview() {
                   <div className="c-block__body">
                     <h3 className="c-block__title">
                       <strong>{"Digital Marketing"}</strong>
-                      {" To Drive Growth"}
+                      {" That Expands Your Reach"}
                     </h3>
                   </div>
                 </a>

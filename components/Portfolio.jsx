@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import gallery from "../data/portfolio.json";
 import styles from "./Portfolio.module.css";
 
 const rows = [
@@ -193,6 +194,8 @@ const rows = [
 ];
 
 export default function Portfolio() {
+  const [filter, setFilter] = useState("Featured");
+  const featured = filter === "Featured";
   const sectionRef = useRef(null);
   const showcaseRef = useRef(null);
   const trackRefs = useRef([]);
@@ -204,7 +207,7 @@ export default function Portfolio() {
   useEffect(() => {
     const section = sectionRef.current;
     const showcase = showcaseRef.current;
-    if (!section || !showcase) return;
+    if (!featured || !section || !showcase) return;
 
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
@@ -413,7 +416,7 @@ export default function Portfolio() {
       showcase.removeEventListener("wheel", handleWheel);
       if (rafId !== null) cancelAnimationFrame(rafId);
     };
-  }, []);
+  }, [featured]);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -465,19 +468,18 @@ export default function Portfolio() {
       <div className={styles.ambient} aria-hidden="true" />
       <div className={styles.header}>
         <div className={styles.headingCopy}>
-          <p className={styles.eyebrow}>Featured Projects</p>
+          <p className={styles.eyebrow}>Showcase</p>
           <h2 id="portfolio-title">
-            Our <strong>Work</strong>
+            Our <strong>Portfolio</strong>
           </h2>
           <p className={styles.subtitle}>
-            Purposefully crafted websites and digital experiences designed for
-            forward-thinking businesses.
+            Explore featured designs or choose an industry to browse design references.
           </p>
         </div>
         <div className={styles.headerAside}>
           <span className={styles.scrollCue} aria-hidden="true">
             <span className={styles.scrollDot} />
-            Scroll or drag to explore
+            {featured ? "Scroll or drag to explore" : "Select a design to enlarge"}
           </span>
           <a href="#quote" className={styles.cta}>
             Start Your Project <span aria-hidden="true">→</span>
@@ -485,7 +487,26 @@ export default function Portfolio() {
         </div>
       </div>
 
-      <div ref={showcaseRef} className={styles.showcase}>
+      <div className={styles.filters} role="group" aria-label="Portfolio categories">
+        {["Featured", ...Object.keys(gallery)].map(key=>(
+          <button key={key} type="button" aria-pressed={filter===key} onClick={()=>setFilter(key)}>{key}</button>
+        ))}
+      </div>
+
+      {!featured && <div className={styles.references}>
+        <p>{filter} design references from Web Design Torque</p>
+        <div className={styles.samples}>
+          {gallery[filter].map((file,i)=>{
+            const image="/assets/portfolio/"+file;
+            const name=filter+" design "+(i+1);
+            return <button type="button" key={file} aria-label={"Preview "+name} onClick={()=>openProject({name,category:"Design reference",image,reference:true,description:"Design reference from Web Design Torque."})}>
+              <img loading="lazy" src={image} alt={name} width="505" height="505"/>
+              <span aria-hidden="true">&nearr;</span>
+            </button>
+          })}
+        </div>
+      </div>}
+      {featured && <div ref={showcaseRef} className={styles.showcase}>
         <div className={styles.fadeLeft} aria-hidden="true" />
         <div className={styles.fadeRight} aria-hidden="true" />
 
@@ -540,12 +561,11 @@ export default function Portfolio() {
             </div>
           </div>
         ))}
-      </div>
+      </div>}
 
       <div className={styles.footerBar}>
         <p>
-          Explore real client builds and custom interface systems across{" "}
-          <strong>10+ industries</strong>.
+          Found a design you like? <strong>Compare your options.</strong>
         </p>
         <a href="#packages" className={styles.secondaryLink}>
           Compare Packages <span aria-hidden="true">→</span>
@@ -577,7 +597,7 @@ export default function Portfolio() {
             </div>
             <div
               className={`${styles.modalMedia} ${
-                activeProject.studio ? styles.modalStudio : ""
+                activeProject.reference ? styles.referenceImage : activeProject.studio ? styles.modalStudio : ""
               }`}
             >
               <img

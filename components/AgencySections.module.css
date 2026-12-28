@@ -281,7 +281,7 @@
 }
 .consult {
   padding-block: clamp(42px, 4vw, 78px);
-  background: linear-gradient(120deg, #06345b, #11225a 55%, #29154e);
+  background: linear-gradient(180deg, #0b1f47, #09142f);
 }
 .consult .wrap,
 .links {
