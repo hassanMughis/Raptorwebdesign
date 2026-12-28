@@ -1,0 +1,1 @@
+var e=(e,t,n)=>{let r;return(...i)=>{let a=e.bind(void 0,...i);clearTimeout(r),n&&!r&&a(),r=setTimeout(n?()=>{r=null}:a,t)}},t=(e,t,n)=>{let r;return(...i)=>{let a=e.bind(void 0,...i);r||(n&&!r&&a(),r=setTimeout(()=>{n||a(),r=null},t))}};export{t as n,e as t};
