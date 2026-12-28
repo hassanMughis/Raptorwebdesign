@@ -26,7 +26,7 @@ export default function ProposalForm({ selectedPlan }) {
           <div
             role="status"
             style={{
-              color: "#102455",
+              color: "#edf5ff",
               fontSize: "16px",
               fontWeight: 600,
               marginBottom: "12px",
