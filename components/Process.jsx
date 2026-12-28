@@ -1,7 +1,11 @@
 import agency from "./AgencySections.module.css";
 export default function Process() {
   return (
-    <div className="dst-wrapper container-fluid gt-l gb-l wp-block-ds-blocks-dst-wrapper">
+    <div
+      id="process"
+      style={{ scrollMarginTop: "88px" }}
+      className="dst-wrapper container-fluid gt-l gb-l wp-block-ds-blocks-dst-wrapper"
+    >
       <div
         className="c-bg"
         style={{ "--dst--bg-layer": "var(--dst--secondary-color1)" }}
@@ -384,7 +388,13 @@ export default function Process() {
               "--dst--subtitle-lh": "1.6",
             }}
           >
-            <div className="c-heading__pre">{"Industries"}</div>
+            <div
+              id="industries"
+              style={{ scrollMarginTop: "125px" }}
+              className="c-heading__pre"
+            >
+              {"Industries"}
+            </div>
             <h2 className="c-heading__title -h2">
               {"Custom Websites Built For Your Industry"}
             </h2>
@@ -409,12 +419,10 @@ export default function Process() {
             >
               <a
                 className="c-btn -link-v2 -default has-icon icon-right"
-                href="https://www.digitalsilk.com/web-design-portfolio/"
-                title="View all industry portfolio"
+                href="#packages"
+                title="Compare packages"
               >
-                <span className="c-btn__txt">
-                  {"View all industry portfolio"}
-                </span>
+                <span className="c-btn__txt">{"Compare packages"}</span>
                 <span className="c-btn__ico">
                   <svg
                     aria-hidden="true"
@@ -477,11 +485,7 @@ export default function Process() {
             />
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
-                <a
-                  aria-label="https://www.digitalsilk.com/web-design/automotive-transportation/"
-                  className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/automotive-transportation/"
-                >
+                <a className="c-block__link" href="#quote">
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
                       <img
@@ -516,11 +520,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE AUTOMOTIVE WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE AUTOMOTIVE WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -544,7 +546,7 @@ export default function Process() {
                 <a
                   aria-label={"Consumer Goods & Product"}
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/consumer-goods-products/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -580,11 +582,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE CONSUMER GOODS WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE CONSUMER GOODS WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -608,7 +608,7 @@ export default function Process() {
                 <a
                   aria-label="Ecommerce"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/ecommerce/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -642,11 +642,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE ECOMMERCE WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE ECOMMERCE WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -670,7 +668,7 @@ export default function Process() {
                 <a
                   aria-label={"Software & Tech"}
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/technology-software/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -704,11 +702,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE TECHNOLOGY WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE TECHNOLOGY WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -732,7 +728,7 @@ export default function Process() {
                 <a
                   aria-label={"Education & University"}
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/education/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -768,11 +764,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE EDUCATION WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE EDUCATION WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -793,11 +787,7 @@ export default function Process() {
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
-                <a
-                  aria-label="Energy"
-                  className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/energy-providers/"
-                >
+                <a aria-label="Energy" className="c-block__link" href="#quote">
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
                       <img
@@ -830,11 +820,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE ENERGY WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE ENERGY WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -858,7 +846,7 @@ export default function Process() {
                 <a
                   aria-label={"Finance & Banking"}
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/finance-banking/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -892,11 +880,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title={"EXPLORE FINANCE & BANKING WEB DESIGN"}
+                        title={"REQUEST A QUOTE"}
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE FINANCE & BANKING WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -917,11 +903,7 @@ export default function Process() {
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
-                <a
-                  aria-label="https://www.digitalsilk.com/web-design/food-beverage/"
-                  className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/food-beverage/"
-                >
+                <a className="c-block__link" href="#quote">
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
                       <img
@@ -954,11 +936,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title={"EXPLORE FOOD & BEVERAGE WEB DESIGN"}
+                        title={"REQUEST A QUOTE"}
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE FOOD & BEVERAGE WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -982,7 +962,7 @@ export default function Process() {
                 <a
                   aria-label="Law Firm"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/law-firm/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -1016,11 +996,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE LEGAL WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE LEGAL WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -1044,7 +1022,7 @@ export default function Process() {
                 <a
                   aria-label="Manufacturing"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/manufacturing/"
+                  href="#quote"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -1078,11 +1056,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE MANUFACTURING WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE MANUFACTURING WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -1103,11 +1079,7 @@ export default function Process() {
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
-                <a
-                  aria-label="https://www.digitalsilk.com/web-design/real-estate/"
-                  className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/real-estate/"
-                >
+                <a className="c-block__link" href="#quote">
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
                       <img
@@ -1140,11 +1112,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE REAL ESTATE WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE REAL ESTATE WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"
@@ -1165,11 +1135,7 @@ export default function Process() {
             </div>
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">
               <article className="c-block dst-card">
-                <a
-                  aria-label="https://www.digitalsilk.com/web-design/healthcare-medical/"
-                  className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/healthcare-medical/"
-                >
+                <a className="c-block__link" href="#quote">
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
                       <img
@@ -1202,11 +1168,9 @@ export default function Process() {
                     >
                       <span
                         className="c-btn -link-v2 -default has-icon icon-right"
-                        title="EXPLORE HEALTHCARE WEB DESIGN"
+                        title="REQUEST A QUOTE"
                       >
-                        <span className="c-btn__txt">
-                          {"EXPLORE HEALTHCARE WEB DESIGN"}
-                        </span>
+                        <span className="c-btn__txt">{"REQUEST A QUOTE"}</span>
                         <span className="c-btn__ico">
                           <svg
                             aria-hidden="true"

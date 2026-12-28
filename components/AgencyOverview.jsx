@@ -154,7 +154,7 @@ export default function AgencyOverview() {
                           <div className="case-studies-video__footer">
                             <button
                               className="case-studies-video__share"
-                              data-ds-media-share-url="https://www.digitalsilk.com/watch/our-work-in-design-development-branding-and-marketing/"
+
                               type="button"
                             >
                               <span>{"Share video link"}</span>
@@ -186,7 +186,7 @@ export default function AgencyOverview() {
                 <a
                   aria-label="Branding strategy"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/branding-agency/branding-strategy/"
+                  href="#services"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -215,7 +215,7 @@ export default function AgencyOverview() {
                 <a
                   aria-label="Custom Web Design"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-design/custom-website-design/"
+                  href="#services"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -244,7 +244,7 @@ export default function AgencyOverview() {
                 <a
                   aria-label="Ecommerce"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/web-development/ecommerce-development/"
+                  href="#services"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">
@@ -273,7 +273,7 @@ export default function AgencyOverview() {
                 <a
                   aria-label="Digital Marketing"
                   className="c-block__link"
-                  href="https://www.digitalsilk.com/digital-marketing/"
+                  href="#services"
                 >
                   <div className="c-block__media" style={{}}>
                     <figure className="c-media c-media__primary">

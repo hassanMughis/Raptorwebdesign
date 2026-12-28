@@ -67,7 +67,7 @@ export default function Footer() {
               >
                 <a
                   className="c-btn -secondary -default has-icon icon-right"
-                  href="https://www.digitalsilk.com/request-a-quote/"
+                  href="#quote"
                   title="Start a project"
                 >
                   <span className="c-btn__txt">{"Start a project"}</span>
@@ -258,7 +258,7 @@ export default function Footer() {
                       <li className="wp-block-navigation-item wp-block-navigation-link">
                         <a
                           className="wp-block-navigation-item__content"
-                          href="https://www.digitalsilk.com/services/"
+                          href="#digital-services"
                         >
                           <span className="wp-block-navigation-item__label">
                             {"Services"}
@@ -268,40 +268,10 @@ export default function Footer() {
                       <li className="wp-block-navigation-item wp-block-navigation-link">
                         <a
                           className="wp-block-navigation-item__content"
-                          href="https://www.digitalsilk.com/digital-silk-reviews/"
+                          href="#reviews"
                         >
                           <span className="wp-block-navigation-item__label">
                             {"Reviews"}
-                          </span>
-                        </a>
-                      </li>
-                      <li className="wp-block-navigation-item wp-block-navigation-link">
-                        <a
-                          className="wp-block-navigation-item__content"
-                          href="https://www.digitalsilk.com/sitemap/"
-                        >
-                          <span className="wp-block-navigation-item__label">
-                            {"Sitemap"}
-                          </span>
-                        </a>
-                      </li>
-                      <li className="wp-block-navigation-item wp-block-navigation-link">
-                        <a
-                          className="wp-block-navigation-item__content"
-                          href="https://www.digitalsilk.com/privacy-policy/"
-                        >
-                          <span className="wp-block-navigation-item__label">
-                            {"Privacy Policy"}
-                          </span>
-                        </a>
-                      </li>
-                      <li className="wp-block-navigation-item wp-block-navigation-link">
-                        <a
-                          className="wp-block-navigation-item__content"
-                          href="https://www.digitalsilk.com/accessibility/"
-                        >
-                          <span className="wp-block-navigation-item__label">
-                            {"Accessibility"}
                           </span>
                         </a>
                       </li>
@@ -329,17 +299,10 @@ export default function Footer() {
                       <p className="has-secondary-1-color has-text-color has-link-color wp-elements-5 wp-block-paragraph">
                         <strong>
                           {"Address: "}
-                          <a
-                            data-id="https://maps.app.goo.gl/5hKvt6Rftr4oCa2m6"
-                            data-type="link"
-                            href="https://maps.app.goo.gl/5hKvt6Rftr4oCa2m6"
-                            rel="noreferrer noopener"
-                            target="_blank"
-                          >
-                            {
-                              "17975 Collins Ave Suite 3401, Miami, FL 33160, United States"
-                            }
-                          </a>
+
+                          {
+                            "17975 Collins Ave Suite 3401, Miami, FL 33160, United States"
+                          }
                         </strong>
                         <br />
                       </p>

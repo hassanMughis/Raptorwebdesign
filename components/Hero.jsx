@@ -185,11 +185,7 @@ export default function Hero({ selectedPlan }) {
                             </svg>{" "}
                           </div>
                           <p className="designrush-widget__text designrush-widget__text--left">
-                            <a
-                              data-id="1483"
-                              data-type="page"
-                              href="https://www.digitalsilk.com/digital-silk-reviews/"
-                            >
+                            <a data-id="1483" data-type="page" href="#reviews">
                               {"5 Star DesignRush Reviews"}
                             </a>
                           </p>
@@ -208,7 +204,7 @@ export default function Hero({ selectedPlan }) {
                         <div className="designrush-widget__column designrush-widget__column--right">
                           <div className="designrush-widget__right-layout">
                             <p className="designrush-widget__text designrush-widget__text--right">
-                              <a href="https://www.digitalsilk.com/forbes-digital-silk/">
+                              <a href="#awards">
                                 {"Best Digital Agency of 2025"}
                               </a>
                             </p>

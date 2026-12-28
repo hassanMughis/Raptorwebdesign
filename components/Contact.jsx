@@ -98,68 +98,6 @@ export default function Contact() {
                 </div>
               </div>
             </div>
-            <div className="dst-socials has-title-left wp-block-ds-blocks-dst-social-networks">
-              <div
-                className="dst-socials__title dst-block-title"
-                style={{
-                  "--dst-block-title-fs": "var(--dst--base-text-size)",
-                  "--dst-block-title-tt": "capitalize",
-                }}
-              >
-                {" Follow Us "}
-              </div>
-              <ul
-                className="social-list"
-                style={{
-                  "--dst-social-align": "flex-start",
-                  "--dst-social-align_mobile": "flex-start",
-                  "--social-icon-gap": "2rem",
-                }}
-              >
-                <li className="social-list__item social-list__item--instagram">
-                  <a
-                    aria-label="Go to instagram"
-                    className="social-list__link"
-                    href="https://www.instagram.com/digitalsilkagency"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    <span className="social-list__icon">
-                      <svg
-                        aria-hidden="true"
-                        className="icon icon-social-instagram social-icon"
-                        height="30"
-                        role="img"
-                        width="30"
-                      >
-                        <use xlinkHref="#social-instagram" />
-                      </svg>{" "}
-                    </span>
-                  </a>
-                </li>
-                <li className="social-list__item social-list__item--linkedin">
-                  <a
-                    aria-label="Go to linkedin"
-                    className="social-list__link"
-                    href="https://www.linkedin.com/company/digitalsilk/"
-                    rel="noopener nofollow"
-                    target="_blank"
-                  >
-                    <span className="social-list__icon">
-                      <svg
-                        aria-hidden="true"
-                        className="icon icon-social-linkedin social-icon"
-                        height="30"
-                        role="img"
-                        width="30"
-                      >
-                        <use xlinkHref="#social-linkedin" />
-                      </svg>{" "}
-                    </span>
-                  </a>
-                </li>
-              </ul>
-            </div>
           </div>
           <div className="ds-column">
             <div

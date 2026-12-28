@@ -73,7 +73,6 @@
 }
 .partners {
   padding: clamp(38px, 4vw, 72px) 0;
-  /* The results captions overlap this section on both layouts. */
   background: linear-gradient(#f4f8ff, #fff 92%);
 }
 .partners .eyebrow {
@@ -394,6 +393,17 @@
   display: block;
   width: 100%;
   height: auto;
+}
+@media (min-width: 1200px) {
+  .offerColumn + :global(.site-header__col.-right) {
+    flex: 0 0 auto;
+    width: auto;
+  }
+}
+.offerColumn:has(.logoOffer) {
+  flex: 1;
+  align-items: center;
+  justify-content: flex-start;
 }
 .logoOffer {
   font-size: 13px;

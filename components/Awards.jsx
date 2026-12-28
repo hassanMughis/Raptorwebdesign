@@ -1,6 +1,10 @@
 export default function Awards() {
   return (
-    <div className="dst-wrapper awards-logos container-fluid px-0 gt-l gb-l wp-block-ds-blocks-dst-wrapper">
+    <div
+      id="awards"
+      style={{ scrollMarginTop: "88px" }}
+      className="dst-wrapper awards-logos container-fluid px-0 gt-l gb-l wp-block-ds-blocks-dst-wrapper"
+    >
       <div
         className="c-bg"
         style={{

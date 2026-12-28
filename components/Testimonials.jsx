@@ -1,7 +1,9 @@
 export default function Testimonials() {
   return (
     <section
+      id="reviews"
       style={{
+        scrollMarginTop: "88px",
         backgroundImage:
           "linear-gradient(#020616, transparent 22%), var(--testimonial-background)",
       }}
@@ -87,25 +89,6 @@ export default function Testimonials() {
                         <div className="c-quote__name">{" Vikram Dewani "}</div>
                       </div>
                     </div>
-                    <a
-                      className="c-quote__source-link c-btn -small has-icon icon-right"
-                      href="https://www.digitalsilk.com/digital-silk-reviews/"
-                      rel="noopener noreferrer"
-                      target="_blank"
-                    >
-                      <span className="c-btn__txt">{"View All Reviews"}</span>
-                      <span className="c-btn__ico">
-                        <svg
-                          aria-hidden="true"
-                          className="icon icon-lib-icon-external"
-                          height="30"
-                          role="img"
-                          width="30"
-                        >
-                          <use xlinkHref="#lib-icon-external" />
-                        </svg>
-                      </span>
-                    </a>
                   </div>
                 </blockquote>
               </div>
@@ -165,33 +148,6 @@ export default function Testimonials() {
                       </div>
                     </div>
                   </div>
-                  <div className="c-block__buttons">
-                    <a
-                      className="c-btn -link -small has-icon icon-right"
-                      href={
-                        "https://www.google.com/search?hl=en-US&gl=us&q=Digital+Silk,+17975+Collins+Ave+Suite+3401,+Sunny+Isles+Beach,+FL+33160&ludocid=16925743728708501917&lsig=AB86z5U6AfJAbCRf5JfG1GH8KDID#lrd=0x88d9ad864eb9258b:0xeae4523eacf7419d,1,,,,"
-                      }
-                      rel="nofollow noopener noreferrer"
-                      target="_blank"
-                      title="VIEW google REVIEWS"
-                    >
-                      <span className="c-btn__txt">
-                        {"VIEW google REVIEWS"}
-                      </span>
-                      <span className="c-btn__ico">
-                        <svg
-                          aria-hidden="true"
-                          className="icon icon-lib-icon-external"
-                          height="30"
-                          role="img"
-                          width="30"
-                        >
-                          <use xlinkHref="#lib-icon-external" />
-                        </svg>
-                      </span>
-                      <span aria-hidden="true" className="c-btn__decor" />
-                    </a>{" "}
-                  </div>
                 </div>
               </article>
             </div>
@@ -221,31 +177,6 @@ export default function Testimonials() {
                       </div>
                     </div>
                   </div>
-                  <div className="c-block__buttons">
-                    <a
-                      className="c-btn -link -small has-icon icon-right"
-                      href="https://www.designrush.com/agency/profile/digital-silk#reviews"
-                      rel="nofollow noopener noreferrer"
-                      target="_blank"
-                      title="VIEW designrush REVIEWS"
-                    >
-                      <span className="c-btn__txt">
-                        {"VIEW designrush REVIEWS"}
-                      </span>
-                      <span className="c-btn__ico">
-                        <svg
-                          aria-hidden="true"
-                          className="icon icon-lib-icon-external"
-                          height="30"
-                          role="img"
-                          width="30"
-                        >
-                          <use xlinkHref="#lib-icon-external" />
-                        </svg>
-                      </span>
-                      <span aria-hidden="true" className="c-btn__decor" />
-                    </a>{" "}
-                  </div>
                 </div>
               </article>
             </div>
@@ -274,32 +205,6 @@ export default function Testimonials() {
                         {" 51 reviews "}
                       </div>
                     </div>
-                  </div>
-                  <div className="c-block__buttons">
-                    <a
-                      className="c-btn -link -small has-icon icon-right"
-                      href="https://clutch.co/profile/digital-silk#reviews"
-                      rel="nofollow noopener noreferrer"
-                      style={{ "--dst--btn-icon-size": "2rem" }}
-                      target="_blank"
-                      title="VIEW CLUTCH REVIEWS"
-                    >
-                      <span className="c-btn__txt">
-                        {"VIEW CLUTCH REVIEWS"}
-                      </span>
-                      <span className="c-btn__ico">
-                        <svg
-                          aria-hidden="true"
-                          className="icon icon-lib-icon-external"
-                          height="30"
-                          role="img"
-                          width="30"
-                        >
-                          <use xlinkHref="#lib-icon-external" />
-                        </svg>
-                      </span>
-                      <span aria-hidden="true" className="c-btn__decor" />
-                    </a>{" "}
                   </div>
                 </div>
               </article>

@@ -1,6 +1,10 @@
 export default function Services() {
   return (
-    <section className="dst-wrapper is-style-colors-inverted container-fluid px-0 gt-l gb wp-block-ds-blocks-dst-wrapper">
+    <section
+      id="services"
+      style={{ scrollMarginTop: "88px" }}
+      className="dst-wrapper is-style-colors-inverted container-fluid px-0 gt-l gb wp-block-ds-blocks-dst-wrapper"
+    >
       <div
         className="c-bg"
         style={{ "--dst--bg-layer": "var(--dst--secondary-color1)" }}
@@ -274,13 +278,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/web-design/custom-website-design/"
-                                      title="Explore our Custom Web Design services"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {
-                                          "Explore our Custom Web Design services"
-                                        }
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -383,13 +385,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/web-development/custom-web-development/"
-                                      title="Explore our Custom Web Development services"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {
-                                          "Explore our Custom Web Development services"
-                                        }
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -497,11 +497,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/ecommerce/"
-                                      title="Explore our eCommerce Web Design"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Explore our eCommerce Web Design"}
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -604,11 +604,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/branding-agency/"
-                                      title="Explore our Branding services"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {"Explore our Branding services"}
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -709,13 +709,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/digital-marketing/"
-                                      title="Explore our Digital Marketing services"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {
-                                          "Explore our Digital Marketing services"
-                                        }
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
@@ -818,13 +816,11 @@ export default function Services() {
                                   >
                                     <a
                                       className="c-btn -link -default has-icon icon-right"
-                                      href="https://www.digitalsilk.com/web-design/website-redesign-services/"
-                                      title="Explore our Website Redesign services"
+                                      href="#packages"
+                                      title="Compare packages"
                                     >
                                       <span className="c-btn__txt">
-                                        {
-                                          "Explore our Website Redesign services"
-                                        }
+                                        {"Compare packages"}
                                       </span>
                                       <span className="c-btn__ico">
                                         <svg
