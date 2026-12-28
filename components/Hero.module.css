@@ -9,7 +9,7 @@
   margin: 0;
   color: inherit;
   position: relative;
-  font-size: clamp(32px, 5.4cqw, 68px);
+  font-size: clamp(40px, 6.5cqw, 84px);
   line-height: 1.04;
   letter-spacing: -0.03em;
   font-weight: 700;
@@ -78,7 +78,7 @@
 }
 @media (max-width: 767px) {
   .copy h1 {
-    font-size: 8.65cqw;
+    font-size: clamp(38px, 10cqw, 54px);
   }
   .copy {
     margin-bottom: 0;
@@ -101,7 +101,7 @@
     max-width: 100%;
   }
   .copy h1 {
-    font-size: clamp(44px, 6.2cqw, 68px);
+    font-size: clamp(56px, 8cqw, 96px);
   }
   .heroRow:has(> .quoteCard) {
     grid-template-columns: minmax(0, 1fr) clamp(350px, 29vw, 560px) !important;
