@@ -1,3 +1,4 @@
+import agency from "./AgencySections.module.css";
 export default function Header() {
   return (
     <header
@@ -6,7 +7,11 @@ export default function Header() {
     >
       <div className="site-header__top wp-block-ds-blocks-dst-navigation-top wp-block-hidden-mobile wp-block-hidden-tablet">
         <div className="site-header__row container">
-          <div className="site-header__col -left wp-block-ds-blocks-dst-navigation-content"></div>
+          <div className="site-header__col -left wp-block-ds-blocks-dst-navigation-content">
+            <a className={agency.logoOffer} href="#digital-services">
+              Need a logo? Explore design services &rarr;
+            </a>
+          </div>
           <div className="site-header__col -right wp-block-ds-blocks-dst-navigation-content">
             <div
               className="nav-main__wrap nav-main__wrap-desktop-collapse js-d-burger-wrap wp-block-ds-blocks-dst-navigation-menu"
@@ -28,7 +33,7 @@ export default function Header() {
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39945"
                     id="menu-item-39945"
                   >
-                    <a href="https://www.digitalsilk.com/about/">{"About"}</a>
+                    <a href="#about">{"About"}</a>
                   </li>
                   <li
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39946"
@@ -58,9 +63,7 @@ export default function Header() {
                     className="menu-item menu-item-type-post_type menu-item-object-page menu-item-39949"
                     id="menu-item-39949"
                   >
-                    <a href="https://www.digitalsilk.com/contact/">
-                      {"Contact"}
-                    </a>
+                    <a href="#contact">{"Contact"}</a>
                   </li>
                   <li
                     className="menu-item menu-item-type-custom menu-item-object-custom menu-item-47901"
@@ -874,7 +877,7 @@ export default function Header() {
             </div>
             <a
               className="c-btn button-alt1 -small"
-              href="https://www.digitalsilk.com/request-a-quote/"
+              href="#quote"
               title="Work With Us"
             >
               <span className="c-btn__txt">{"Work With Us"}</span>

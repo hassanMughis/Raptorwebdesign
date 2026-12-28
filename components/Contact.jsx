@@ -2,7 +2,11 @@ import ContactForm from "./ContactForm";
 
 export default function Contact() {
   return (
-    <div className="dst-contact-footer ds-columns gt gb">
+    <div
+      id="contact"
+      style={{ scrollMarginTop: "76px" }}
+      className="dst-contact-footer ds-columns gt gb"
+    >
       <div className="c-bg">
         {" "}
         <div

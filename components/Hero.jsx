@@ -232,8 +232,10 @@ export default function Hero({ selectedPlan }) {
                       </div>
                     </div>
                     <div
+                      id="quote"
                       className={`ds-column c-form-steps ${styles.quoteCard}`}
                       style={{
+                        scrollMarginTop: "110px",
                         "--col-padding": "3.2rem 6rem 3rem",
                         "--col-padding-tablet": "3rem",
                         "--col-padding-mobile": "3rem",

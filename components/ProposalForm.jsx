@@ -1,4 +1,4 @@
-﻿const fields = [
+const fields = [
   { name: "name", type: "text", label: "Full Name *", autoComplete: "name" },
   {
     name: "email",
@@ -32,7 +32,7 @@ export default function ProposalForm({ selectedPlan }) {
               marginBottom: "12px",
             }}
           >
-            Package: {selectedPlan}
+            Selected: {selectedPlan}
             <input type="hidden" name="package" value={selectedPlan} />
           </div>
         )}

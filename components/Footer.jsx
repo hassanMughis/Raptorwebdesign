@@ -11,7 +11,7 @@ export default function Footer() {
           className="c-bg"
           style={{
             "--dst--bg-layer":
-              "linear-gradient(120deg, #087BA9 7.74%, #075D98 45.77%, #36218A 92.26%)",
+              "linear-gradient(90deg, #075580, #123b86 48%, #382084)",
           }}
         />
         <div className="c-decoration">

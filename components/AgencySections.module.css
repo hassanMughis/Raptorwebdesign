@@ -1,0 +1,442 @@
+.wrap {
+  width: min(88%, 1380px);
+  margin-inline: auto;
+  position: relative;
+  font-size: clamp(17px, 1.32vw, 22px);
+  line-height: 1.5;
+  text-align: left;
+}
+.wrap p {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+.wrap .eyebrow {
+  color: #13eeff;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(14px, 1.08vw, 19px);
+  line-height: 1.4;
+  letter-spacing: 0.17em;
+  margin: 0 0 16px;
+}
+.wrap .title {
+  font-size: clamp(34px, 3.45vw, 65px);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  font-weight: 700;
+  margin: 0 0 24px;
+  color: inherit;
+  text-transform: none;
+}
+.title strong {
+  background: linear-gradient(100deg, #c4dfff, #959bff 49%, #c452ff);
+  background-clip: text;
+  color: transparent;
+  font-weight: inherit;
+}
+.wrap .action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 14px 27px;
+  background: linear-gradient(24deg, #793df5, #008ff5);
+  min-height: 54px;
+  line-height: 1.2;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-weight: 700;
+  text-decoration: none;
+  color: white;
+  transition: filter 0.2s;
+}
+.wrap .action span {
+  font-size: 23px;
+  line-height: 1;
+}
+.wrap .action:hover {
+  filter: brightness(1.17);
+}
+.wrap :is(a, button):focus-visible {
+  outline: 3px solid #10eaff;
+  outline-offset: 4px;
+}
+.directory,
+.about,
+.experience,
+.numbers,
+.consult {
+  background: #03071a;
+  color: white;
+}
+.partners {
+  padding: clamp(38px, 4vw, 72px) 0;
+  /* The results captions overlap this section on both layouts. */
+  background: linear-gradient(#f4f8ff, #fff 92%);
+}
+.partners .eyebrow {
+  color: #355cbe;
+  text-align: center;
+  margin-bottom: 34px;
+}
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+.logos img {
+  filter: brightness(0) saturate(100%) invert(15%) sepia(28%) saturate(2271%)
+    hue-rotate(193deg) brightness(92%);
+  width: 15%;
+  max-height: 52px;
+  object-fit: contain;
+}
+.directory,
+.about,
+.experience,
+.growth,
+.numbers,
+.consult {
+  padding: clamp(60px, 6.5vw, 115px) 0;
+  scroll-margin-top: 90px;
+}
+.directory .wrap,
+.numbers .wrap {
+  text-align: center;
+}
+.directory {
+  background:
+    radial-gradient(ellipse at top left, #11224e, transparent 65%), #070e28;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 44px;
+  border-top: 1px solid #36405e;
+}
+.services button {
+  text-align: left;
+  display: grid;
+  align-content: start;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  padding: 32px 26px;
+  border: 0;
+  border-bottom: 1px solid #36405e;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+.services svg {
+  color: #46e4ff;
+}
+.services button b {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 26px;
+  line-height: 1.1;
+  color: #91a7eb;
+}
+.services button:is(:hover, :focus-visible) {
+  background: linear-gradient(125deg, #133b72, #2a1455);
+}
+.services span,
+.services small {
+  grid-column: 1/-1;
+}
+.services span {
+  font-size: clamp(21px, 1.7vw, 30px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.services small {
+  font-size: clamp(16px, 1.16vw, 20px);
+  line-height: 1.45;
+  color: #c6d3ef;
+}
+.about {
+  background:
+    radial-gradient(ellipse at 12% 50%, #182657, transparent 58%),
+    linear-gradient(#070e28, #020716);
+  padding-block: clamp(32px, 3.5vw, 64px);
+}
+.growth {
+  background: linear-gradient(#fff, #eff4ff 65%, #e8eeff);
+  color: #101d47;
+}
+.about .wrap,
+.growth .wrap {
+  display: grid;
+  grid-template-columns: 0.95fr 1fr;
+  gap: 7%;
+  align-items: center;
+}
+.growth .eyebrow {
+  color: #355cbe;
+}
+.growth strong {
+  background-image: linear-gradient(115deg, #016ec3, #7642d8);
+}
+.photo {
+  position: relative;
+  isolation: isolate;
+}
+.photo:before {
+  content: "";
+  position: absolute;
+  inset: 8% 6% -4% -4%;
+  z-index: -1;
+  background: linear-gradient(140deg, #00d4ff, #7734df);
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about dl {
+  margin: 26px 0;
+  display: grid;
+  gap: 5px;
+}
+.about dt {
+  font-size: 1.1em;
+  color: #78e4ff;
+  font-weight: 700;
+}
+.about dd {
+  color: #d7dff5;
+  margin: 0 0 10px;
+  font-size: 0.92em;
+}
+.experience {
+  background: linear-gradient(90deg, #040a27 0%, #101746eb 42%, #29115844);
+  position: relative;
+  isolation: isolate;
+}
+.experience:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/assets/torque/cta-2-girl-img.jpg") left center/cover;
+  transform: scaleX(-1);
+}
+.experience:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(#020716, transparent 24%),
+    linear-gradient(90deg, #040a27 0%, #101746f5 41%, #25105133 95%);
+}
+.experience .wrap > *:not(.action) {
+  max-width: 55%;
+}
+.experience .action,
+.growth .action {
+  margin-top: 28px;
+}
+.growth {
+  padding-block: clamp(36px, 4vw, 70px);
+}
+.growth .wrap {
+  grid-template-columns: 1.3fr 0.8fr;
+}
+.growth img {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+}
+.numbers {
+  background:
+    radial-gradient(ellipse at top left, #13275a, transparent 70%), #020616;
+  padding-bottom: clamp(34px, 4vw, 64px);
+}
+.numbers dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 48px 0 0;
+  gap: 25px;
+}
+.numbers dl div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.numbers dt {
+  font-weight: 500;
+  font-size: clamp(15px, 1.3vw, 22px);
+}
+.numbers dd {
+  color: #64e9ff;
+  font-size: clamp(32px, 4vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0;
+  line-height: 1.3;
+}
+.consult {
+  padding-block: clamp(42px, 4vw, 78px);
+  background: linear-gradient(120deg, #06345b, #11225a 55%, #29154e);
+}
+.consult .wrap,
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.links {
+  justify-content: flex-start;
+  gap: 10px 32px;
+}
+.links a {
+  color: #fff;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.links a:hover {
+  color: #45ebff;
+}
+@media (max-width: 960px) {
+  .services,
+  .numbers dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .about .wrap {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .photo {
+    width: 90%;
+    max-width: 520px;
+    margin: auto;
+  }
+  .photo img {
+    max-height: 330px;
+    object-fit: cover;
+  }
+  .experience .wrap > *:not(.action) {
+    max-width: 72%;
+  }
+}
+@media (max-width: 680px) {
+  .services,
+  .growth .wrap {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .logos {
+    justify-content: center;
+    gap: 24px;
+  }
+  .logos img {
+    width: 27%;
+    height: 35px;
+  }
+  .services button {
+    padding: 24px 4px;
+    grid-template-columns: 30px 1fr auto;
+    column-gap: 14px;
+  }
+  .services svg {
+    width: 28px;
+    height: 28px;
+  }
+  .services span {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .services small {
+    grid-column: 2/-1;
+  }
+  .services button b {
+    grid-column: 3;
+  }
+  .growth img {
+    width: 68%;
+    margin-top: 24px;
+  }
+  .experience .wrap > *:not(.action) {
+    max-width: none;
+  }
+  .experience:after {
+    background:
+      linear-gradient(#020716, transparent 20%),
+      linear-gradient(90deg, #070f31fa, #1c1649b8);
+  }
+  .numbers dl {
+    gap: 24px 10px;
+  }
+  .numbers dd {
+    font-size: 8vw;
+  }
+  .numbers dl div {
+    justify-content: flex-end;
+  }
+  .wrap .title {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+}
+.consultActions {
+  display: grid;
+  gap: 14px;
+  width: min(100%, 265px);
+}
+.consultActions img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.logoOffer {
+  font-size: 13px;
+  color: #7ceaff;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.logoOffer:hover {
+  color: white;
+}
+@media (max-width: 1199px) {
+  .logoOffer {
+    display: none;
+  }
+}
+ol.phases {
+  counter-reset: phase;
+  display: grid;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 0;
+  text-align: left;
+}
+ol.phases li {
+  counter-increment: phase;
+  position: relative;
+  padding-left: 54px;
+  font-size: clamp(16px, 1.18vw, 20px);
+  line-height: 1.45;
+}
+ol.phases li:before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  content: counter(phase, decimal-leading-zero);
+  font-size: 26px;
+  font-weight: 700;
+  color: #4867da;
+  line-height: 1.1;
+}
+ol.phases strong {
+  display: block;
+  font-size: 1.15em;
+  margin-bottom: 4px;
+}

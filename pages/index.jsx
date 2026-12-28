@@ -7,11 +7,19 @@ import DesignResults from "../components/DesignResults";
 import AgencyOverview from "../components/AgencyOverview";
 import { useState } from "react";
 import Packages from "../components/Packages";
-import RequestProposal from "../components/RequestProposal";
+import {
+  Partners,
+  ServiceDirectory,
+  AboutAgency,
+  CustomerExperience,
+  GrowthBanner,
+  AgencyNumbers,
+  Consultation,
+} from "../components/AgencySections";
 import Process from "../components/Process";
 import Testimonials from "../components/Testimonials";
 import Services from "../components/Services";
-import DiscussProject from "../components/DiscussProject";
+
 import Differentiators from "../components/Differentiators";
 import Locations from "../components/Locations";
 import Newsletter from "../components/Newsletter";
@@ -53,18 +61,23 @@ export default function Home() {
         <main className="site-content" id="main-content" role="main">
           <Hero selectedPlan={selectedPlan} />
           <DesignResults />
+          <Partners />
           <AgencyOverview />
+          <ServiceDirectory onSelect={requestQuote} />
+          <AboutAgency />
           <Packages onSelect={requestQuote} />
-          <RequestProposal />
+          <CustomerExperience />
           <Process />
+          <GrowthBanner />
+          <AgencyNumbers />
           <Testimonials />
           <Services />
-          <DiscussProject />
           <Differentiators />
           <Locations />
           <Newsletter />
           <Awards />
           <Contact />
+          <Consultation />
         </main>
         <Footer />
         <NewsletterPopup />

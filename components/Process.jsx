@@ -1,3 +1,4 @@
+import agency from "./AgencySections.module.css";
 export default function Process() {
   return (
     <div className="dst-wrapper container-fluid gt-l gb-l wp-block-ds-blocks-dst-wrapper">
@@ -72,11 +73,21 @@ export default function Process() {
                     </h2>
                   </div>
                   <div className="c-heading__description is-wysiwyg">
-                    <p className="wp-block-paragraph">
-                      {
-                        "Our design process takes the guesswork out of website design and development. Here is how it works."
-                      }
-                    </p>
+                    <ol className={agency.phases}>
+                      <li>
+                        <strong>Consultation</strong>Tell us who you want to
+                        reach and what a successful launch looks like.
+                      </li>
+                      <li>
+                        <strong>Research &amp; development</strong>We study your
+                        market, map the customer journey and build your site.
+                      </li>
+                      <li>
+                        <strong>Marketing</strong>After launch, we use search,
+                        social media and paid campaigns to bring visitors to
+                        your site.
+                      </li>
+                    </ol>
                   </div>
                 </div>
               </div>
@@ -460,7 +471,8 @@ export default function Process() {
             <template
               className="dst-slider__arrow-template"
               dangerouslySetInnerHTML={{
-                __html: '<img alt="arrow pointing toward right" class="icon icon-33402 -library" decoding="async" height="30" loading="lazy" role="presentation" src="/assets/images/2026/08/lib-arrow-rainbow.webp" width="18">',
+                __html:
+                  '<img alt="arrow pointing toward right" class="icon icon-33402 -library" decoding="async" height="30" loading="lazy" role="presentation" src="/assets/images/2026/08/lib-arrow-rainbow.webp" width="18">',
               }}
             />
             <div className="dst-cards__item wp-block-ds-blocks-c-card-item">

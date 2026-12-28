@@ -1,6 +1,12 @@
 export default function Testimonials() {
   return (
-    <section className="dst-wrapper dst-testimonials-wrap container-fluid gt-l gb-l wp-block-ds-blocks-dst-wrapper">
+    <section
+      style={{
+        backgroundImage:
+          "linear-gradient(#020616, transparent 22%), var(--testimonial-background)",
+      }}
+      className="dst-wrapper dst-testimonials-wrap container-fluid gt-l gb-l wp-block-ds-blocks-dst-wrapper"
+    >
       <div className="c-bg" style={{ "--dst--bg-layer": "#00031f" }} />{" "}
       <div className="dst-wrapper__inner">
         <div className="container gb-s dst-heading text-center text-center-mobile wp-block-ds-blocks-c-heading">

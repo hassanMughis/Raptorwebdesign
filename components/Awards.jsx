@@ -5,7 +5,7 @@ export default function Awards() {
         className="c-bg"
         style={{
           "--dst--bg-layer":
-            "linear-gradient(90deg, #D1E8FA 0%, #E0D6FA 16%, #F0F0F0 42%, #F2F0FA 62%, #D6DEFA 82%, #C7E6FA 100%)",
+            "linear-gradient(115deg, #edf6ff, #ffffff 50%, #eef0ff)",
         }}
       />{" "}
       <div className="dst-wrapper__inner">

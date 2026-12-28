@@ -104,7 +104,6 @@
   scrollbar-color: #33dfef #273557;
   scrollbar-gutter: stable;
   align-content: start;
-  border-top: 1px solid #344169;
   margin: 0;
   display: grid;
   gap: 9px;
@@ -200,7 +199,6 @@
 }
 .contact {
   margin-top: auto;
-  border-top: 1px solid #344169;
   padding: 17px 0;
   display: flex;
   justify-content: center;
