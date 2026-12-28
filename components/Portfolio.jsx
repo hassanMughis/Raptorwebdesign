@@ -124,8 +124,7 @@ const rows = [
         category: "Food & Beverage",
         description:
           "Culinary innovation hub combining bold photography, product catalogs, and mobile-first recipes.",
-        image:
-          "/assets/images/2026/08/Ventura-Foods-portfolio-image-new.webp",
+        image: "/assets/images/2026/08/Ventura-Foods-portfolio-image-new.webp",
       },
     ],
   },
@@ -146,16 +145,14 @@ const rows = [
         category: "Food & Beverage",
         description:
           "Culinary innovation hub combining bold photography, product catalogs, and mobile-first recipes.",
-        image:
-          "/assets/images/2026/08/Ventura-Foods-portfolio-image-new.webp",
+        image: "/assets/images/2026/08/Ventura-Foods-portfolio-image-new.webp",
       },
       {
         name: "Layered Platform Design",
         category: "Web Architecture",
         description:
           "Modular digital platform blueprint uniting storefronts, analytics, and scalable UI components.",
-        image:
-          "/assets/images/2026/08/07-Launch-Ongoing-Optimization.jpg.webp",
+        image: "/assets/images/2026/08/07-Launch-Ongoing-Optimization.jpg.webp",
         studio: true,
       },
       {
@@ -209,9 +206,7 @@ export default function Portfolio() {
     const showcase = showcaseRef.current;
     if (!featured || !section || !showcase) return;
 
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    );
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
     let rafId = null;
     let currentProgress = 0.5;
@@ -401,7 +396,9 @@ export default function Portfolio() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     window.addEventListener("resize", handleResize, { passive: true });
     showcase.addEventListener("pointerdown", handlePointerDown);
-    window.addEventListener("pointermove", handlePointerMove, { passive: true });
+    window.addEventListener("pointermove", handlePointerMove, {
+      passive: true,
+    });
     window.addEventListener("pointerup", handlePointerUp);
     window.addEventListener("pointercancel", handlePointerUp);
     showcase.addEventListener("wheel", handleWheel, { passive: true });
@@ -445,7 +442,8 @@ export default function Portfolio() {
   function handleQuoteClick() {
     closeProject();
     requestAnimationFrame(() => {
-      const form = document.getElementById("gform_7") || document.getElementById("quote");
+      const form =
+        document.getElementById("gform_7") || document.getElementById("quote");
       if (!form) return;
       const nameInput = form.querySelector("input[name=name]");
       if (nameInput) nameInput.focus({ preventScroll: true });
@@ -473,13 +471,16 @@ export default function Portfolio() {
             Our <strong>Portfolio</strong>
           </h2>
           <p className={styles.subtitle}>
-            Explore featured designs or choose an industry to browse design references.
+            Explore featured designs or choose an industry to browse design
+            references.
           </p>
         </div>
         <div className={styles.headerAside}>
           <span className={styles.scrollCue} aria-hidden="true">
             <span className={styles.scrollDot} />
-            {featured ? "Scroll or drag to explore" : "Select a design to enlarge"}
+            {featured
+              ? "Scroll or drag to explore"
+              : "Select a design to enlarge"}
           </span>
           <a href="#quote" className={styles.cta}>
             Start Your Project <span aria-hidden="true">→</span>
@@ -487,81 +488,119 @@ export default function Portfolio() {
         </div>
       </div>
 
-      <div className={styles.filters} role="group" aria-label="Portfolio categories">
-        {["Featured", ...Object.keys(gallery)].map(key=>(
-          <button key={key} type="button" aria-pressed={filter===key} onClick={()=>setFilter(key)}>{key}</button>
+      <div
+        className={styles.filters}
+        role="group"
+        aria-label="Portfolio categories"
+      >
+        {["Featured", ...Object.keys(gallery)].map((key) => (
+          <button
+            key={key}
+            type="button"
+            aria-pressed={filter === key}
+            onClick={() => setFilter(key)}
+          >
+            {key}
+          </button>
         ))}
       </div>
 
-      {!featured && <div className={styles.references}>
-        <p>{filter} design references from Web Design Torque</p>
-        <div className={styles.samples}>
-          {gallery[filter].map((file,i)=>{
-            const image="/assets/portfolio/"+file;
-            const name=filter+" design "+(i+1);
-            return <button type="button" key={file} aria-label={"Preview "+name} onClick={()=>openProject({name,category:"Design reference",image,reference:true,description:"Design reference from Web Design Torque."})}>
-              <img loading="lazy" src={image} alt={name} width="505" height="505"/>
-              <span aria-hidden="true">&nearr;</span>
-            </button>
-          })}
-        </div>
-      </div>}
-      {featured && <div ref={showcaseRef} className={styles.showcase}>
-        <div className={styles.fadeLeft} aria-hidden="true" />
-        <div className={styles.fadeRight} aria-hidden="true" />
-
-        {rows.map((row, rowIndex) => (
-          <div
-            key={row.id}
-            data-row-dir={row.direction}
-            ref={(el) => {
-              viewportRefs.current[rowIndex] = el;
-            }}
-            className={styles.rowViewport}
-          >
-            <div
-              ref={(el) => {
-                trackRefs.current[rowIndex] = el;
-              }}
-              className={styles.track}
-            >
-              {row.items.map((project, itemIndex) => (
+      {!featured && (
+        <div className={styles.references}>
+          <p>{filter} design references from Web Design Torque</p>
+          <div className={styles.samples}>
+            {gallery[filter].map((file, i) => {
+              const image = "/assets/portfolio/" + file;
+              const name = filter + " design " + (i + 1);
+              return (
                 <button
                   type="button"
-                  key={`${row.id}-${itemIndex}-${project.name}`}
-                  className={`${styles.card} ${
-                    project.studio ? styles.studioCard : ""
-                  }`}
-                  onClick={() => {
-                    if (didDragRef.current) return;
-                    openProject(project);
-                  }}
-                  aria-label={`Preview ${project.name} (${project.category})`}
+                  key={file}
+                  aria-label={"Preview " + name}
+                  onClick={() =>
+                    openProject({
+                      name,
+                      category: "Design reference",
+                      image,
+                      reference: true,
+                      description: "Design reference from Web Design Torque.",
+                    })
+                  }
                 >
-                  <span className={styles.screen}>
-                    <img
-                      src={project.image}
-                      alt={`${project.name} — ${project.category} web design screen`}
-                      loading="lazy"
-                      decoding="async"
-                      draggable={false}
-                    />
-                  </span>
-                  <span className={styles.overlay}>
-                    <span className={styles.meta}>
-                      <span className={styles.category}>{project.category}</span>
-                      <span className={styles.title}>{project.name}</span>
-                    </span>
-                    <span className={styles.expand} aria-hidden="true">
-                      ↗
-                    </span>
-                  </span>
+                  <img
+                    loading="lazy"
+                    src={image}
+                    alt={name}
+                    width="505"
+                    height="505"
+                  />
+                  <span aria-hidden="true">&nearr;</span>
                 </button>
-              ))}
-            </div>
+              );
+            })}
           </div>
-        ))}
-      </div>}
+        </div>
+      )}
+      {featured && (
+        <div ref={showcaseRef} className={styles.showcase}>
+          <div className={styles.fadeLeft} aria-hidden="true" />
+          <div className={styles.fadeRight} aria-hidden="true" />
+
+          {rows.map((row, rowIndex) => (
+            <div
+              key={row.id}
+              data-row-dir={row.direction}
+              ref={(el) => {
+                viewportRefs.current[rowIndex] = el;
+              }}
+              className={styles.rowViewport}
+            >
+              <div
+                ref={(el) => {
+                  trackRefs.current[rowIndex] = el;
+                }}
+                className={styles.track}
+              >
+                {row.items.map((project, itemIndex) => (
+                  <button
+                    type="button"
+                    key={`${row.id}-${itemIndex}-${project.name}`}
+                    className={`${styles.card} ${
+                      project.studio ? styles.studioCard : ""
+                    }`}
+                    onClick={() => {
+                      if (didDragRef.current) return;
+                      openProject(project);
+                    }}
+                    aria-label={`Preview ${project.name} (${project.category})`}
+                  >
+                    <span className={styles.screen}>
+                      <img
+                        src={project.image}
+                        alt={`${project.name} — ${project.category} web design screen`}
+                        loading="lazy"
+                        decoding="async"
+                        draggable={false}
+                      />
+                    </span>
+                    <span className={styles.overlay}>
+                      <span className={styles.meta}>
+                        <span className={styles.category}>
+                          {project.category}
+                        </span>
+                        <span className={styles.title}>{project.name}</span>
+                      </span>
+                      <span className={styles.expand} aria-hidden="true">
+                        ↗
+                      </span>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
 
       <div className={styles.footerBar}>
         <p>
@@ -597,7 +636,11 @@ export default function Portfolio() {
             </div>
             <div
               className={`${styles.modalMedia} ${
-                activeProject.reference ? styles.referenceImage : activeProject.studio ? styles.modalStudio : ""
+                activeProject.reference
+                  ? styles.referenceImage
+                  : activeProject.studio
+                    ? styles.modalStudio
+                    : ""
               }`}
             >
               <img
