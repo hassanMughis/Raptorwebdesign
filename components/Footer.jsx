@@ -45,7 +45,7 @@ export default function Footer() {
               >
                 <a
                   className="c-btn -secondary -default has-icon icon-right"
-                  href="#quote"
+                  href="/request-a-proposal"
                   title="Start a project"
                 >
                   <span className="c-btn__txt">{"Start a project"}</span>
@@ -79,7 +79,7 @@ export default function Footer() {
             style={{ display: "flex", justifyContent: "center" }}
           >
             <a
-              href="#main-content"
+              href="/"
               aria-label="Raptorwebdesign home"
               style={{ width: "min(80%, clamp(300px, 46%, 560px))" }}
             >
@@ -144,7 +144,7 @@ export default function Footer() {
                       <li className="wp-block-navigation-item wp-block-navigation-link">
                         <a
                           className="wp-block-navigation-item__content"
-                          href="#digital-services"
+                          href="/services"
                         >
                           <span className="wp-block-navigation-item__label">
                             {"Services"}
@@ -154,14 +154,16 @@ export default function Footer() {
                       <li className="wp-block-navigation-item wp-block-navigation-link">
                         <a
                           className="wp-block-navigation-item__content"
-                          href="#packages"
+                          href="/#packages"
                         >
                           <span className="wp-block-navigation-item__label">
                             {"Packages"}
                           </span>
                         </a>
                       </li>
-                    </ul>
+                    <li className="wp-block-navigation-item"><a href="/#portfolio">Portfolio</a></li>
+                      <li className="wp-block-navigation-item"><a href="/#process">Process</a></li>
+                      <li className="wp-block-navigation-item"><a href="/sitemap">Sitemap</a></li></ul>
                   </nav>
                 </div>
                 <div
@@ -174,7 +176,7 @@ export default function Footer() {
                   <div className="dst-simple-text container-fluid px-0 wp-block-ds-blocks-simple-text">
                     <div className="dst-simple-text__inner is-wysiwyg">
                       <p className="has-secondary-1-color has-text-color has-link-color wp-elements-4 wp-block-paragraph">
-                        <a href="#contact">Contact us</a>
+                        <a href="/contact">Contact us</a>
                       </p>
                     </div>
                   </div>

@@ -1,0 +1,24 @@
+.pageDirectory {background:linear-gradient(130deg,#071631,#22104a);color:white;padding:clamp(130px,12vw,200px) var(--site-inset) 90px}
+.pageDirectory :is(h1,h2,h3){color:white;margin-bottom:24px}
+.pageDirectory h3{font-size:24px;color:#6ef3ff}
+.pageDirectory>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:42px}
+.pageDirectory a{display:block;color:white;padding:10px 0;border-bottom:1px solid #ffffff36;font-size:18px}
+.pageDirectory a:hover{color:#6ef3ff}
+.sampleLabel{position:fixed;bottom:6px;left:6px;z-index:100;background:#071631ed;color:white;padding:5px 10px;font:12px/1.3 Arial;pointer-events:none;border-radius:3px}
+.showFull .dst-ba-card__image-wrapper{height:auto!important;max-height:none!important}
+.showFull .dst-ba-card__image{height:auto!important;max-height:none!important;position:static!important}
+.pageBlocks .c-block__link:not(a){pointer-events:none}
+.pageBlocks .case-studies-list__video-trigger{cursor:default}
+.pageBlocks .c-form-steps{background:white}
+.pageBlocks:has(.blog-grid){background:linear-gradient(145deg,#071531,#20124b);color:white;padding:clamp(120px,12vw,180px) var(--site-inset) 80px}
+.pageBlocks:has(.blog-grid) :is(.blog-listing,.container,.s-category-tabs){padding:0;margin:0 auto;width:100%;max-width:none}
+.pageBlocks:has(.blog-grid) h1{color:white;margin:24px 0 48px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:32px}
+.blog-grid .c-block__body{padding:20px 0}
+.blog-grid .c-block__title{color:white;font-size:23px;line-height:1.25}
+.blog-grid .c-block__tag{color:cyan;display:block;margin-bottom:10px}
+.blog-grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.pageBlocks .testimonials-single__text{max-height:none;display:block;overflow:visible}
+.pageBlocks .dst-ba-card.showFull .dst-ba-card__image-wrapper::after{display:none}
+.pageBlocks .testimonials-listings__filter:not(a){cursor:default}
+.pageBlocks .c-form-steps #inquiry-slot{width:100%}

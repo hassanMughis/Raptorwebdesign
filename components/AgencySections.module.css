@@ -394,7 +394,7 @@
   width: 100%;
   height: auto;
 }
-@media (min-width: 1200px) {
+@media (width > 1112px) {
   .offerColumn + :global(.site-header__col.-right) {
     flex: 0 0 auto;
     width: auto;
@@ -414,7 +414,7 @@
 .logoOffer:hover {
   color: white;
 }
-@media (max-width: 1199px) {
+@media (max-width: 1112px) {
   .logoOffer {
     display: none;
   }
